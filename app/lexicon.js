@@ -14,7 +14,7 @@ window.LEXICON = {
   "Guadalajara": {"en": "Guadalajara, Mexico's second city", "match": ["guadalajara"]},
   "Jehová": {"en": "the Lord, Jehovah", "match": ["lord"]},
   "Monterrey": {"en": "Monterrey, a big city in the north", "match": ["monterrey"]},
-  "Muertos": {"en": "the Dead (in Día de Muertos)", "match": ["dead"]},
+  "Madres": {"en": "Mothers (in Día de las Madres)", "match": ["mother's"]},
   "México": {"en": "Mexico", "match": ["mexico"], "note": "The x sounds like a strong h."},
   "Navidad": {"en": "Christmas", "match": ["christmas"]},
   "Oaxaca": {"en": "Oaxaca, a state and city in the south", "match": ["oaxaca"]},

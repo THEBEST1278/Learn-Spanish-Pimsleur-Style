@@ -536,7 +536,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `da56280874` | feliz Navidad | fe-LIS na-bi-DAD | merry Christmas |  |
 | `9731d5669f` | feliz año nuevo | fe-LIS A-nyo NWE-bo | happy new year |  |
 | `427b9a96a5` | feliz cumpleaños | fe-LIS kum-ple-A-nyos | happy birthday |  |
-| `8180461f13` | el Día de Muertos | el DI-a de MWER-tos | the Day of the Dead |  |
+| `d407be4e22` | feliz Día de las Madres | fe-LIS DI-a de las MA-dres | happy Mother's Day |  |
 | `25962cd56c` | las posadas | las po-SA-das | the posadas (Christmas parties) |  |
 | `98d73bf98a` | ¿qué vas a hacer en el puente? | ¿ke bas a a-SER en el PWEN-te? | what are you doing for the holiday? |  |
 | `3e349ddbd0` | en el puente? | en el PWEN-te? | part of: what are you doing for the holiday? |  |

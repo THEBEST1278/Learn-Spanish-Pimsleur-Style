@@ -19,9 +19,9 @@ window.AUDIO = {
  "Guadalajara": "2d19b16bea",
  "Jehová": "5b7ead493e",
  "Jehová es mi pastor": "ae70c76298",
+ "Madres": "c8fe177b61",
  "Monterrey": "d74d60a7b4",
  "Monterrey. hablamos español en casa.": "a3ae174fe4",
- "Muertos": "a63d7a9f23",
  "México": "e9d4eca609",
  "México!": "3b768ebadd",
  "México.": "a87b62102c",
@@ -574,7 +574,6 @@ window.AUDIO = {
  "efectivo, entonces. aquí está.": "11ee271723",
  "efectivo?": "46b018f49a",
  "el": "4f1ea4f09d",
- "el Día de Muertos": "8180461f13",
  "el abuelo y la abuela": "88fb456ef9",
  "el aire no funciona": "d3bfbea501",
  "el arco iris que vemos lucir": "b981cc296c",
@@ -859,6 +858,7 @@ window.AUDIO = {
  "favor. gracias.": "05007183f2",
  "felicidades": "7b4faedcd0",
  "feliz": "b9081c99fc",
+ "feliz Día de las Madres": "d407be4e22",
  "feliz Navidad": "da56280874",
  "feliz año nuevo": "9731d5669f",
  "feliz cumpleaños": "427b9a96a5",
@@ -2424,4 +2424,4 @@ window.AUDIO = {
  "órale": "45320fd26c"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 73714320;
+window.AUDIO_BYTES = 73718640;

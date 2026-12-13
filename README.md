@@ -70,7 +70,7 @@ voice (learners can turn this off under More › Settings).
   Mexico), follow-along text with the pronunciation guide, both gender settings, native speaker audio.
 - **Phase 2:** A1, Units 1 to 28 (greetings, numbers and pesos, the café, food, shopping and the
   tianguis, directions, the camión, metro and Uber, the airport, the hotel, family, free time and futbol,
-  days and time, weather, feelings, health, the phone and WhatsApp, holidays, Día de Muertos and the
+  days and time, weather, feelings, health, the phone and WhatsApp, holidays, Mother's Day and the
   posadas, faith, reactions, around town, problems, opinions), each with a Talk conversation.
 - **Phase 3:** spelling and sounds (Letters), Sounds flashcards and a list of every sound (the spelling
   that makes it, like the ñ in año, stands out in each word and lights up while it is said), Read, a
