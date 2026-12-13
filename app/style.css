@@ -1,21 +1,24 @@
 :root {
-  /* The red, white and green of the Mexican flag, with the blue of talavera pottery for listening. */
-  --bg: #faf6f2;
+  /* The Mexican flag: green for the main colour, red for listening, white, and the gold of the eagle. */
+  --bg: #f6f7f4;
   --surface: #ffffff;
-  --surface-2: #f3e9e3;
-  --text: #2a1614;
-  --muted: #6e5853;
-  --border: #e8d9d1;
-  --accent: #b3122e;
+  --surface-2: #e8f1ec;
+  --text: #11241a;
+  --muted: #56685d;
+  --border: #d5e2da;
+  --accent: #006847;
   --accent-text: #ffffff;
-  --accent-soft: #fbe5e8;
-  --listen: #1f4e9c;
+  --accent-soft: #dcefe5;
+  --listen: #c8102e;
   --speak: #006847;
-  --grade: #7a4a9e;
+  --grade: #a8741a;
   --ok: #1e7a4c;
   --warn-bg: #fff3d6;
   --warn-text: #6b4a00;
-  --stone: #006847;
+  --stone: #c8102e;
+  --flag-green: #006847;
+  --flag-white: #ffffff;
+  --flag-red: #ce1126;
   --radius: 14px;
   --tabbar-h: 64px;
   /* The language's own text (kept under the engine's old name): the usual sans-serif. */
@@ -23,23 +26,37 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #160d0c;
-    --surface: #221513;
-    --surface-2: #2e1d1a;
-    --text: #f4e8e4;
-    --muted: #b49d97;
-    --border: #44302b;
-    --accent: #ff7088;
-    --accent-text: #1a0709;
-    --accent-soft: #42161e;
-    --listen: #8fb3f2;
-    --speak: #5fd3a0;
-    --grade: #c4a3e6;
+    --bg: #0e1612;
+    --surface: #16211b;
+    --surface-2: #1e2c24;
+    --text: #e9f2ec;
+    --muted: #9db1a5;
+    --border: #2c3d33;
+    --accent: #3fc287;
+    --accent-text: #06170e;
+    --accent-soft: #15382a;
+    --listen: #ff6b7d;
+    --speak: #3fc287;
+    --grade: #e7b45a;
     --ok: #6cc893;
     --warn-bg: #3a2f14;
     --warn-text: #f3d68a;
-    --stone: #5fd3a0;
+    --stone: #ff6b7d;
+    --flag-white: #e9f2ec;
   }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1612; --surface: #16211b; --surface-2: #1e2c24; --text: #e9f2ec; --muted: #9db1a5;
+  --border: #2c3d33; --accent: #3fc287; --accent-text: #06170e; --accent-soft: #15382a; --listen: #ff6b7d;
+  --speak: #3fc287; --grade: #e7b45a; --ok: #6cc893; --warn-bg: #3a2f14; --warn-text: #f3d68a;
+  --stone: #ff6b7d; --flag-white: #e9f2ec;
+}
+
+/* The flag's three stripes across the top of every screen. */
+body::before {
+  content: ""; position: fixed; top: 0; left: 0; right: 0; height: 5px; z-index: 50; pointer-events: none;
+  background: linear-gradient(90deg, var(--flag-green) 0 33.34%, var(--flag-white) 33.34% 66.67%, var(--flag-red) 66.67%);
+  box-shadow: 0 1px 0 var(--border);
 }
 
 /* hidden always hides, whatever display a component sets (tabs switched off in index.html, empty levels). */
