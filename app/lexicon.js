@@ -18,7 +18,6 @@ window.LEXICON = {
   "México": {"en": "Mexico", "match": ["mexico"], "note": "The x sounds like a strong h."},
   "Navidad": {"en": "Christmas", "match": ["christmas"]},
   "Oaxaca": {"en": "Oaxaca, a state and city in the south", "match": ["oaxaca"]},
-  "Sofía": {"en": "Sofía (a name)", "match": ["sofía"]},
   "Teotihuacán": {"en": "Teotihuacán, the ancient city of pyramids near Mexico City", "match": ["teotihuacán"]},
   "Uber": {"en": "Uber", "match": ["uber"]},
   "Unidos": {"en": "United", "match": ["united"]},

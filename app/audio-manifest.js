@@ -36,8 +36,6 @@ window.AUDIO = {
  "Oaxaca, con mi familia.": "219b2766a1",
  "Oaxaca.": "22f0aaf720",
  "Oaxaca?": "0713c3e52e",
- "Sofía": "fa93a35986",
- "Sofía!": "6f0b29c9d1",
  "Teotihuacán": "aa07a03855",
  "Uber": "f1905b7e8d",
  "Unidos": "3d0817dfc5",
@@ -144,7 +142,9 @@ window.AUDIO = {
  "amaneció": "01e3628aa2",
  "ambulancia": "98d58c0a38",
  "amiga": "11c67d6301",
+ "amiga!": "401312f3b0",
  "amigo": "01f07beb85",
+ "amigo!": "792edb04e9",
  "amigo.": "3f43fbc351",
  "amigos": "49ce789146",
  "amigos. mi hermano también viene. te va a encantar.": "06e92ee522",
@@ -1994,6 +1994,8 @@ window.AUDIO = {
  "trigo": "191743ecc9",
  "triste": "f47590ee58",
  "tu": "a3da4c6307",
+ "tu amiga!": "8c646e8844",
+ "tu amigo!": "446374982c",
  "tu familia?": "4e4ccff104",
  "tu fin de semana?": "5d6450a70a",
  "tu hermano fue?": "0574d865fb",
@@ -2189,7 +2191,8 @@ window.AUDIO = {
  "yo también. ¿mañana, si tienes tiempo?": "f31d49caaa",
  "yo te pido": "0681bbdb86",
  "yo trabajé ayer.": "818f25690c",
- "yo, Sofía!": "8b43cfe1bb",
+ "yo, tu amiga!": "7c297addac",
+ "yo, tu amigo!": "40aaaa1223",
  "yo. ¿me escuchas?": "a179e483ed",
  "zapato": "d508dffa96",
  "zócalo": "dd5552cc81",
@@ -2239,7 +2242,8 @@ window.AUDIO = {
  "¡qué padre! ¿con quién?": "d445173b83",
  "¡qué padre! ¿y qué más?": "d860179380",
  "¡salud!": "53819c32c2",
- "¡soy yo, Sofía!": "88e15d0785",
+ "¡soy yo, tu amiga!": "05606aa96a",
+ "¡soy yo, tu amigo!": "d0a1ae1677",
  "¡viva México!": "b7651187e2",
  "¡vámonos!": "93d61842af",
  "¡ya hablas muy bien!": "dee296cc92",
@@ -2424,4 +2428,4 @@ window.AUDIO = {
  "órale": "45320fd26c"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 73718640;
+window.AUDIO_BYTES = 73829520;

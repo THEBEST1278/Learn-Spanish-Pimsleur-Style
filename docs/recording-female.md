@@ -524,7 +524,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3717182000` | número equivocado | NU-me-ro e-ki-bo-KA-do | wrong number |  |
 | `c10e2f183d` | ¡hola! soy yo. ¿me escuchas? | ¡O-la! soy yo. ¿me es-KU-chas? | conversation: Hi! It's me. Can you hear me? |  |
 | `c7670fffeb` | ¿quién habla? no te escucho. | ¿kyen A-bla? no te es-KU-cho. | conversation: Who's calling? I can't hear you. |  |
-| `88e15d0785` | ¡soy yo, Sofía! | ¡soy yo, so-FI-a! | conversation: It's me, Sofía! |  |
+| `05606aa96a` | ¡soy yo, tu amiga! | ¡soy yo, tu a-MI-ga! | conversation: It's me, your friend! |  |
 | `16573ccba8` | ah, perdón. te llamo luego. | a, per-DON. te YA-mo LWE-go. | conversation: Ah, sorry. I'll call you back. |  |
 | `7396604c4c` | mejor mándame un mensaje por WhatsApp. | me-HOR MAN-da-me un men-SA-he por WATS-ap. | conversation: Better send me a message on WhatsApp. |  |
 | `5e1c65f132` | sale. hablamos luego. | SA-le. a-BLA-mos LWE-go. | conversation: Okay. Talk to you later. |  |
