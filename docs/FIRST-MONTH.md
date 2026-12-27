@@ -34,6 +34,10 @@ Units 25 to 28 finish A1. Then A2 (Units 29 to 38) teaches the past and the futu
 patterns, all by ear. And learn a song: *Los pollitos dicen* is the easiest place to start, and
 *Las mañanitas* is the one you'll hear at every birthday.
 
+B1 (Units 39 to 50) comes after that: telling a story with *fui* and *iba*, wishes (*quiero que vengas*),
+*what if* (*si tuviera tiempo, iría*), and real situations such as renting a place or a job interview. The
+conversations are longer. If the verbs feel like a lot, go back to Units 29 to 38 for a week first.
+
 ## Tips
 
 - **Always out loud.** Whispering or thinking the answer doesn't build the mouth memory you need.

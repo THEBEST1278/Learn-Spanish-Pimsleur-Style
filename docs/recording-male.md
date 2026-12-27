@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 723 of 739 recorded so far.
+For a man: these are the forms a man says. 723 of 1166 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -874,6 +874,480 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ca863ededc` | ¡no manches! ¿y entonces? | ¡no MAN-ches! ¿i en-TON-ses? | conversation: No way! And then? | yes |
 | `7a890ccfe2` | entonces tomé un taxi. al final llegué bien. | en-TON-ses to-ME un TAK-si. al fi-NAL ye-GE byen. | conversation: So I took a taxi. In the end I got there fine. | yes |
 
+## Unit 39 · How it used to be
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `38b68c08fe` | cuando era niño | KWAN-do E-ra NI-nyo | when I was a child |  |
+| `822eac050a` | era niño | E-ra NI-nyo | part of: when I was a child |  |
+| `06a384fd55` | vivíamos en el campo | bi-BI-a-mos en el KAM-po | we used to live in the countryside |  |
+| `921a0bcf5f` | en el campo | en el KAM-po | part of: we used to live in the countryside |  |
+| `65c52cdd5e` | antes jugaba futbol | AN-tes hu-GA-ba FUT-bol | I used to play soccer |  |
+| `2237dcdee4` | jugaba futbol | hu-GA-ba FUT-bol | part of: I used to play soccer |  |
+| `c381c4ac41` | mi abuela cocinaba muy rico | mi a-BWE-la ko-si-NA-ba muy RRI-ko | my grandmother used to cook really well |  |
+| `ed318ac854` | cocinaba muy rico | ko-si-NA-ba muy RRI-ko | part of: my grandmother used to cook really well |  |
+| `61df22e4fa` | no había internet | no a-BI-a in-ter-NET | there was no internet |  |
+| `6273f51580` | íbamos al mar cada verano | I-ba-mos al mar KA-da be-RA-no | we used to go to the sea every summer |  |
+| `fc832441c3` | cada verano | KA-da be-RA-no | part of: we used to go to the sea every summer |  |
+| `6cc5517f3b` | ¿cómo eras de niño? | ¿KO-mo E-ras de NI-nyo? | what were you like as a child? (to a man) |  |
+| `40ac1202a1` | eras de niño? | E-ras de NI-nyo? | part of: what were you like as a child? |  |
+| `d1b0d5014f` | ¿cómo eras de niña? | ¿KO-mo E-ras de NI-nya? | what were you like as a child? (to a woman) |  |
+| `ca2aed7194` | eras de niña? | E-ras de NI-nya? | part of: what were you like as a child? |  |
+| `72c5682e03` | era muy tímido | E-ra muy TI-mi-do | I was very shy |  |
+| `8cafe9b88f` | muy tímido | muy TI-mi-do | part of: I was very shy |  |
+| `2c020d9a5a` | me gustaban los caballos | me gus-TA-ban los ka-BA-yos | I used to like horses |  |
+| `0f57833890` | los caballos | los ka-BA-yos | part of: I used to like horses |  |
+| `e9bc5a4067` | ya no es así | ya no es a-SI | it's not like that anymore |  |
+| `32b00f8a83` | es así | es a-SI | part of: it's not like that anymore |  |
+| `4a05b8b060` | ya no fumo |  | example in the note for: it's not like that anymore |  |
+| `05cb96f645` | me acuerdo de todo | me a-KWER-do de TO-do | I remember everything |  |
+| `25a20a9252` | de todo | de TO-do | part of: I remember everything |  |
+| `ace36c1251` | todo ha cambiado | TO-do a kam-BYA-do | everything has changed |  |
+| `01c7f2a12b` | ha cambiado | a kam-BYA-do | part of: everything has changed |  |
+| `80f9b808d6` | mira, esta foto es de cuando era niño. | MI-ra, ES-ta FO-to es de KWAN-do E-ra NI-nyo. | conversation: Look, this photo is from when I was a child. |  |
+| `02e4949f4e` | ¡qué padre! ¿dónde vivían? | ¡ke PA-dre! ¿DON-de bi-BI-an? | conversation: How cool! Where did you live? |  |
+| `7daf80db1f` | vivíamos en el campo, con mis abuelos. no había internet ni teléfono. | bi-BI-a-mos en el KAM-po, kon mis a-BWE-los. no a-BI-a in-ter-NET ni te-LE-fo-no. | conversation: We lived in the countryside, with my grandparents. There was no internet and no telephone. |  |
+| `f37e8bef6e` | ¿y qué hacían? | ¿i ke a-SI-an? | conversation: And what did you do? |  |
+| `25fd49e09f` | jugábamos afuera todo el día. íbamos al río y mi abuela cocinaba muy rico. | hu-GA-ba-mos a-FWE-ra TO-do el DI-a. I-ba-mos al RRI-o i mi a-BWE-la ko-si-NA-ba muy RRI-ko. | conversation: We played outside all day. We used to go to the river, and my grandmother cooked really well. |  |
+| `131d4b6c2e` | ¿y tú? ¿cómo eras de niña? | ¿i tu? ¿KO-mo E-ras de NI-nya? | conversation: And you? What were you like as a child? |  |
+| `5427357be5` | era muy tímido, pero me gustaban los caballos. | E-ra muy TI-mi-do, PE-ro me gus-TA-ban los ka-BA-yos. | conversation: I was very shy, but I liked horses. |  |
+| `694a185591` | ¿y todavía te gustan? | ¿i to-da-BI-a te GUS-tan? | conversation: And do you still like them? |  |
+| `2821e638de` | sí, pero ahora vivo en la ciudad. ya no es así. | si, PE-ro a-O-ra BI-bo en la syu-DAD. ya no es a-SI. | conversation: Yes, but now I live in the city. It's not like that anymore. |  |
+| `47fa81099c` | es verdad. todo ha cambiado. | es ber-DAD. TO-do a kam-BYA-do. | conversation: It's true. Everything has changed. |  |
+| `842d8695f2` | pero usted se acuerda de todo. | PE-ro us-TED se a-KWER-da de TO-do. | conversation: But you remember everything. |  |
+| `5a6555093c` | de todo, gracias a Dios. ven, te enseño más fotos. | de TO-do, GRA-syas a dyos. ben, te en-SE-nyo mas FO-tos. | conversation: Everything, thank God. Come, I'll show you more photos. |  |
+
+## Unit 40 · What was going on
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `4738d2ddda` | estaba cocinando cuando llamaste | es-TA-ba ko-si-NAN-do KWAN-do ya-MAS-te | I was cooking when you called |  |
+| `428e70c822` | cuando llamaste | KWAN-do ya-MAS-te | part of: I was cooking when you called |  |
+| `0e97236813` | iba a llamarte | I-ba a ya-MAR-te | I was going to call you |  |
+| `bf89902a6f` | a llamarte | a ya-MAR-te | part of: I was going to call you |  |
+| `3354ffd4dd` | mientras dormía | MYEN-tras dor-MI-a | while I was sleeping |  |
+| `569bfa2268` | dormía | dor-MI-a | part of: while I was sleeping |  |
+| `5604d415e7` | se me olvidó | se me ol-bi-DO | I forgot |  |
+| `39d35edf52` | me olvidó | me ol-bi-DO | part of: I forgot |  |
+| `0b1cb360f4` | se me cayó el celular | se me ka-YO el se-lu-LAR | I dropped my phone |  |
+| `d2c5d84b4d` | cayó el celular | ka-YO el se-lu-LAR | part of: I dropped my phone |  |
+| `08342412be` | no sabía | no sa-BI-a | I didn't know |  |
+| `9dade6da7f` | sabía | sa-BI-a | part of: I didn't know |  |
+| `37c4ccfe86` | ¿qué estabas haciendo? | ¿ke es-TA-bas a-SYEN-do? | what were you doing? |  |
+| `41d5170dde` | estabas haciendo? | es-TA-bas a-SYEN-do? | part of: what were you doing? |  |
+| `fd79b6591e` | me di cuenta muy tarde | me di KWEN-ta muy TAR-de | I realized too late |  |
+| `660d057a0e` | muy tarde | muy TAR-de | part of: I realized too late |  |
+| `dcc20c1b49` | había mucha gente | a-BI-a MU-cha HEN-te | there were a lot of people |  |
+| `331ca27648` | mucha gente | MU-cha HEN-te | part of: there were a lot of people |  |
+| `f9c62bde47` | nadie me dijo | NA-dye me DI-ho | nobody told me |  |
+| `3eba511e43` | me dijo | me DI-ho | part of: nobody told me |  |
+| `6b566f865b` | cuando salí, ya no llovía | KWAN-do sa-LI, ya no yo-BI-a | when I went out, it wasn't raining anymore |  |
+| `0a6633ee8d` | ya no llovía | ya no yo-BI-a | part of: when I went out, it wasn't raining anymore |  |
+| `3dd5fdf83a` | por eso llegué tarde | por E-so ye-GE TAR-de | that's why I was late |  |
+| `60599ea88e` | llegué tarde | ye-GE TAR-de | part of: that's why I was late |  |
+| `874bfeab31` | ¡por fin! ¿qué estabas haciendo? | ¡por fin! ¿ke es-TA-bas a-SYEN-do? | conversation: Finally! What were you doing? |  |
+| `698b7f9174` | perdón, iba a llamarte, pero se me cayó el celular. | per-DON, I-ba a ya-MAR-te, PE-ro se me ka-YO el se-lu-LAR. | conversation: Sorry, I was going to call you, but I dropped my phone. |  |
+| `538e9fc669` | ¿en serio? ¿dónde? | ¿en SE-ryo? ¿DON-de? | conversation: Really? Where? |  |
+| `ee284edf57` | en el metro. había mucha gente y no me di cuenta. | en el ME-tro. a-BI-a MU-cha HEN-te i no me di KWEN-ta. | conversation: In the metro. There were a lot of people and I didn't realize. |  |
+| `3d3db58e7d` | ¡no manches! ¿y lo encontraste? | ¡no MAN-ches! ¿i lo en-kon-TRAS-te? | conversation: No way! And did you find it? |  |
+| `09caa65933` | sí. una señora lo vio mientras yo salía. | si. U-na se-NYO-ra lo byo MYEN-tras yo sa-LI-a. | conversation: Yes. A lady saw it while I was getting off. |  |
+| `bc0f8dae2c` | qué bueno. todavía hay gente buena. | ke BWE-no. to-da-BI-a ay HEN-te BWE-na. | conversation: I'm glad. There are still good people. |  |
+| `be143f2a71` | sí, pero por eso llegué tarde. ¿y la película? | si, PE-ro por E-so ye-GE TAR-de. ¿i la pe-LI-ku-la? | conversation: Yes, but that's why I was late. And the movie? |  |
+| `9283c35c81` | ya empezó, pero no pasa nada. estaba lloviendo y nadie llegó temprano. | ya em-pe-SO, PE-ro no PA-sa NA-da. es-TA-ba yo-BYEN-do i NA-dye ye-GO tem-PRA-no. | conversation: It already started, but no worries. It was raining and nobody got here early. |  |
+| `45dac5e1b9` | cuando salí de la casa, ya no llovía. | KWAN-do sa-LI de la KA-sa, ya no yo-BI-a. | conversation: When I left the house, it wasn't raining anymore. |  |
+| `98733fbdea` | ándale, vamos. yo compro las palomitas. | AN-da-le, BA-mos. yo KOM-pro las pa-lo-MI-tas. | conversation: Come on, let's go. I'll buy the popcorn. |  |
+
+## Unit 41 · Before that
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e1ba03f27e` | nunca había visto algo así | NUN-ka a-BI-a BIS-to AL-go a-SI | I had never seen anything like it |  |
+| `91fb9ed750` | algo así | AL-go a-SI | part of: I had never seen anything like it |  |
+| `00f7b0ad8c` | cuando llegué, ya se había ido | KWAN-do ye-GE, ya se a-BI-a I-do | when I arrived, he had already left |  |
+| `764eb5c1c1` | ya se había ido | ya se a-BI-a I-do | part of: when I arrived, he had already left |  |
+| `fbfa7b8b81` | ya había comido | ya a-BI-a ko-MI-do | I had already eaten |  |
+| `b7497eb6e4` | había comido | a-BI-a ko-MI-do | part of: I had already eaten |  |
+| `9853347787` | había dejado la llave adentro | a-BI-a de-HA-do la YA-be a-DEN-tro | I had left the key inside |  |
+| `2e453db869` | la llave adentro | la YA-be a-DEN-tro | part of: I had left the key inside |  |
+| `cb3fffb04a` | no había cargado el celular | no a-BI-a kar-GA-do el se-lu-LAR | I hadn't charged my phone |  |
+| `d640bfc36b` | cargado el celular | kar-GA-do el se-lu-LAR | part of: I hadn't charged my phone |  |
+| `8c145ce4e1` | me lo habías prometido | me lo a-BI-as pro-me-TI-do | you had promised me |  |
+| `4b6e65e441` | habías prometido | a-BI-as pro-me-TI-do | part of: you had promised me |  |
+| `f0491d5a68` | habíamos quedado a las seis | a-BI-a-mos ke-DA-do a las seys | we had agreed on six o'clock |  |
+| `7841e481ed` | a las seis | a las seys | part of: we had agreed on six o'clock |  |
+| `02014b7cc6` | llevo dos años aquí | YE-bo dos A-nyos a-KI | I've been here for two years |  |
+| `24ca1a5b76` | dos años aquí | dos A-nyos a-KI | part of: I've been here for two years |  |
+| `e97db1a2c7` | hace mucho que no te veo | A-se MU-cho ke no te BE-o | I haven't seen you in a long time |  |
+| `8b27bd11e8` | que no te veo | ke no te BE-o | part of: I haven't seen you in a long time |  |
+| `00bda935ce` | acabo de llegar | a-KA-bo de ye-GAR | I just arrived |  |
+| `5e822cb2be` | de llegar | de ye-GAR | part of: I just arrived |  |
+| `d620d5a670` | todavía no he terminado | to-da-BI-a no e ter-mi-NA-do | I haven't finished yet |  |
+| `8003c3e318` | no he terminado | no e ter-mi-NA-do | part of: I haven't finished yet |  |
+| `0cbead9c70` | ¿cuánto tiempo llevas estudiando español? | ¿KWAN-to TYEM-po YE-bas es-tu-DYAN-do es-pa-NYOL? | how long have you been studying Spanish? |  |
+| `6e26e8b5e5` | llevas estudiando español? | YE-bas es-tu-DYAN-do es-pa-NYOL? | part of: how long have you been studying Spanish? |  |
+| `95d2850fd1` | ¡hola! ¡hace mucho que no te veo! | ¡O-la! ¡A-se MU-cho ke no te BE-o! | conversation: Hi! I haven't seen you in a long time! |  |
+| `b34e8bc1e7` | ¡qué sorpresa! acabo de llegar a Guadalajara. | ¡ke sor-PRE-sa! a-KA-bo de ye-GAR a gwa-da-la-HA-ra. | conversation: What a surprise! I just arrived in Guadalajara. |  |
+| `4475364904` | yo llevo dos años aquí. ¿no te había dicho? | yo YE-bo dos A-nyos a-KI. ¿no te a-BI-a DI-cho? | conversation: I've been here for two years. Hadn't I told you? |  |
+| `db12112234` | no, no sabía. la última vez, habíamos quedado a las seis… | no, no sa-BI-a. la UL-ti-ma bes, a-BI-a-mos ke-DA-do a las seys… | conversation: No, I didn't know. Last time, we had agreed on six o'clock… |  |
+| `d6fe63765e` | ¡ay, sí! y cuando llegué, ya te habías ido. | ¡ay, si! i KWAN-do ye-GE, ya te a-BI-as I-do. | conversation: Oh, yes! And when I arrived, you had already left. |  |
+| `6c5d033d28` | te esperé una hora. me lo habías prometido. | te es-pe-RE U-na O-ra. me lo a-BI-as pro-me-TI-do. | conversation: I waited an hour for you. You had promised me. |  |
+| `4519b997a5` | perdón. no había cargado el celular y había dejado las llaves adentro. | per-DON. no a-BI-a kar-GA-do el se-lu-LAR i a-BI-a de-HA-do las YA-bes a-DEN-tro. | conversation: Sorry. I hadn't charged my phone and I had left the keys inside. |  |
+| `daed938eb0` | no te preocupes. ¿ya comiste? | no te pre-o-KU-pes. ¿ya ko-MIS-te? | conversation: Don't worry. Have you eaten? |  |
+| `77b22a7267` | todavía no. ¿conoces las tortas ahogadas? | to-da-BI-a no. ¿ko-NO-ses las TOR-tas a-o-GA-das? | conversation: Not yet. Do you know tortas ahogadas? |  |
+| `5fe0568aac` | no, nunca las he probado. | no, NUN-ka las e pro-BA-do. | conversation: No, I've never tried them. |  |
+| `16ae686c8e` | entonces vamos. ahora sí, yo invito. | en-TON-ses BA-mos. a-O-ra si, yo in-BI-to. | conversation: Then let's go. This time it's on me. |  |
+
+## Unit 42 · Wishes and hopes
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `2f211c2625` | quiero que vengas | KYE-ro ke BEN-gas | I want you to come |  |
+| `3bf2909cd0` | que vengas | ke BEN-gas | part of: I want you to come |  |
+| `99de9fbef5` | espero que estés bien | es-PE-ro ke es-TES byen | I hope you're well |  |
+| `f7098dadfb` | que estés bien | ke es-TES byen | part of: I hope you're well |  |
+| `22f994fb94` | ojalá no llueva | o-ha-LA no YWE-ba | I hope it doesn't rain |  |
+| `132bf6722a` | no llueva | no YWE-ba | part of: I hope it doesn't rain |  |
+| `4c08b0debe` | necesito que me ayudes | ne-se-SI-to ke me a-YU-des | I need you to help me |  |
+| `b7d1921b4c` | que me ayudes | ke me a-YU-des | part of: I need you to help me |  |
+| `bb03e2fd3a` | ¿quieres que te lleve? | ¿KYE-res ke te YE-be? | do you want me to give you a ride? |  |
+| `02fb297765` | que te lleve? | ke te YE-be? | part of: do you want me to give you a ride? |  |
+| `7707b58f74` | me alegra que estés aquí | me a-LE-gra ke es-TES a-KI | I'm glad you're here |  |
+| `363d85d74a` | que estés aquí | ke es-TES a-KI | part of: I'm glad you're here |  |
+| `fc30d9b1c3` | es mejor que descanses | es me-HOR ke des-KAN-ses | you'd better rest |  |
+| `dfd3bcdbb0` | que descanses | ke des-KAN-ses | part of: you'd better rest |  |
+| `3826e9fc1a` | que tengas buen viaje | ke TEN-gas bwen BYA-he | have a good trip |  |
+| `ea8d4f1cd0` | buen viaje | bwen BYA-he | part of: have a good trip |  |
+| `87ea489e8b` | no quiero que te vayas | no KYE-ro ke te BA-yas | I don't want you to go |  |
+| `9e0fa73fb9` | que te vayas | ke te BA-yas | part of: I don't want you to go |  |
+| `561a3b097b` | dile que me llame | DI-le ke me YA-me | tell him to call me |  |
+| `a9828b491d` | que me llame | ke me YA-me | part of: tell him to call me |  |
+| `8a2aead9cd` | para que sepas | PA-ra ke SE-pas | just so you know |  |
+| `ef212c18da` | que sepas | ke SE-pas | part of: just so you know |  |
+| `8aa42f32b9` | ¿ya tienes todo? ¿quieres que te lleve a la terminal? | ¿ya TYE-nes TO-do? ¿KYE-res ke te YE-be a la ter-mi-NAL? | conversation: Do you have everything? Do you want me to give you a ride to the bus station? |  |
+| `26f4372c2c` | sí, por favor. espero que no haya tráfico. | si, por fa-BOR. es-PE-ro ke no A-ya TRA-fi-ko. | conversation: Yes, please. I hope there's no traffic. |  |
+| `631d847386` | ojalá. ¿a qué hora sale el camión? | o-ha-LA. ¿a ke O-ra SA-le el ka-MYON? | conversation: I hope so. What time does the bus leave? |  |
+| `c949c055f5` | a las nueve. necesito que me ayudes con esta maleta. | a las NWE-be. ne-se-SI-to ke me a-YU-des kon ES-ta ma-LE-ta. | conversation: At nine. I need you to help me with this suitcase. |  |
+| `8aa3d89814` | claro. no quiero que te vayas, ¿eh? | KLA-ro. no KYE-ro ke te BA-yas, ¿e? | conversation: Of course. I don't want you to go, you know. |  |
+| `e7e459fa26` | yo tampoco quiero irme. quiero que vengas a visitarme. | yo tam-PO-ko KYE-ro IR-me. KYE-ro ke BEN-gas a bi-si-TAR-me. | conversation: I don't want to leave either. I want you to come visit me. |  |
+| `cea0bf1350` | te lo prometo. mi mamá te hizo unas tortas, para que comas en el camino. | te lo pro-ME-to. mi ma-MA te I-so U-nas TOR-tas, PA-ra ke KO-mas en el ka-MI-no. | conversation: I promise. My mom made you some sandwiches, so you can eat on the way. |  |
+| `30262c7bc0` | ¡qué linda! dile que muchas gracias. | ¡ke LIN-da! DI-le ke MU-chas GRA-syas. | conversation: How sweet! Tell her thank you very much. |  |
+| `422aafabef` | llámame cuando llegues, para que no me preocupe. | YA-ma-me KWAN-do YE-ges, PA-ra ke no me pre-o-KU-pe. | conversation: Call me when you get there, so I don't worry. |  |
+| `79386f3687` | sí. me alegra mucho que seamos amigos. | si. me a-LE-gra MU-cho ke se-A-mos a-MI-gos. | conversation: I will. I'm so glad we're friends. |  |
+| `0cbfff7321` | a mí también. ¡que tengas buen viaje! que Dios te cuide. | a mi tam-BYEN. ¡ke TEN-gas bwen BYA-he! ke dyos te KWI-de. | conversation: Me too. Have a good trip! May God take care of you. |  |
+
+## Unit 43 · Saying what you think
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `95936a9719` | en mi opinión | en mi o-pi-NYON | in my opinion |  |
+| `1fd80c115f` | mi opinión | mi o-pi-NYON | part of: in my opinion |  |
+| `0db15b0465` | me parece que sí | me pa-RE-se ke si | I think so |  |
+| `5237df4dec` | que sí | ke si | part of: I think so |  |
+| `7e1cb16ca0` | me parece que no |  | example in the note for: I think so |  |
+| `d742e14473` | no creo que sea buena idea | no KRE-o ke SE-a BWE-na i-DE-a | I don't think it's a good idea |  |
+| `ad8fbbea8b` | que sea buena idea | ke SE-a BWE-na i-DE-a | part of: I don't think it's a good idea |  |
+| `7d10ac8205` | no estoy de acuerdo contigo | no es-TOY de a-KWER-do kon-TI-go | I don't agree with you |  |
+| `ca1864cadf` | de acuerdo contigo | de a-KWER-do kon-TI-go | part of: I don't agree with you |  |
+| `7680cce1b7` | depende | de-PEN-de | it depends |  |
+| `fe153f5455` | por un lado es bueno, por otro es caro | por un LA-do es BWE-no, por O-tro es KA-ro | on the one hand it's good, on the other it's expensive |  |
+| `bbba94fd84` | por otro es caro | por O-tro es KA-ro | part of: on the one hand it's good, on the other it's expensive |  |
+| `5e9aeb576c` | estoy seguro | es-TOY se-GU-ro | I'm sure |  |
+| `2cd0ed60fa` | es verdad, pero no es tan fácil | es ber-DAD, PE-ro no es tan FA-sil | it's true, but it's not that easy |  |
+| `9e022732d5` | no es tan fácil | no es tan FA-sil | part of: it's true, but it's not that easy |  |
+| `8d64a4ee37` | dudo que venga | DU-do ke BEN-ga | I doubt he'll come |  |
+| `225d579d73` | que venga | ke BEN-ga | part of: I doubt he'll come |  |
+| `b8d63345e1` | aunque sea difícil | AWN-ke SE-a di-FI-sil | even if it's difficult |  |
+| `f72a873d6f` | sea difícil | SE-a di-FI-sil | part of: even if it's difficult |  |
+| `f260c76f34` | cambié de opinión | kam-BYE de o-pi-NYON | I changed my mind |  |
+| `ce34ecf18e` | de opinión | de o-pi-NYON | part of: I changed my mind |  |
+| `d30e02770b` | vale la pena intentarlo | BA-le la PE-na in-ten-TAR-lo | it's worth trying |  |
+| `56e94dfd34` | la pena intentarlo | la PE-na in-ten-TAR-lo | part of: it's worth trying |  |
+| `88da3605f5` | ¿tú qué piensas? ¿es mejor vivir en la ciudad o en un pueblo? | ¿tu ke PYEN-sas? ¿es me-HOR bi-BIR en la syu-DAD o en un PWE-blo? | conversation: What do you think? Is it better to live in the city or in a small town? |  |
+| `7bab9aac3f` | depende. en mi opinión, un pueblo es más tranquilo. | de-PEN-de. en mi o-pi-NYON, un PWE-blo es mas tran-KI-lo. | conversation: It depends. In my opinion, a small town is quieter. |  |
+| `d6171b900d` | no estoy de acuerdo contigo. en un pueblo no hay trabajo. | no es-TOY de a-KWER-do kon-TI-go. en un PWE-blo no ay tra-BA-ho. | conversation: I don't agree with you. In a small town there's no work. |  |
+| `da06d80429` | es verdad, pero no creo que sea tan difícil. hoy muchos trabajan desde su casa. | es ber-DAD, PE-ro no KRE-o ke SE-a tan di-FI-sil. oy MU-chos tra-BA-han DES-de su KA-sa. | conversation: It's true, but I don't think it's that difficult. Today many people work from home. |  |
+| `76c173cf7b` | por un lado, sí. por otro, el internet es malo. | por un LA-do, si. por O-tro, el in-ter-NET es MA-lo. | conversation: On the one hand, yes. On the other, the internet is bad. |  |
+| `df516691e1` | ¿segura? en el pueblo de mi tía funciona muy bien. | ¿se-GU-ra? en el PWE-blo de mi TI-a fun-SYO-na muy byen. | conversation: Are you sure? In my aunt's town it works very well. |  |
+| `7dc874937c` | bueno, me parece que tienes razón. ¿y no te aburres? | BWE-no, me pa-RE-se ke TYE-nes rra-SON. ¿i no te a-BU-rres? | conversation: Well, I think you're right. And don't you get bored? |  |
+| `0970bf03e7` | no. la gente platica, todos se conocen. | no. la HEN-te pla-TI-ka, TO-dos se ko-NO-sen. | conversation: No. People chat, everyone knows each other. |  |
+| `9f0de1c68d` | ¡eso es lo malo! todos saben todo. | ¡E-so es lo MA-lo! TO-dos SA-ben TO-do. | conversation: That's the bad part! Everyone knows everything. |  |
+| `566abd4add` | ¡ja, ja! eso sí. pero vale la pena intentarlo. | ¡ha, ha! E-so si. PE-ro BA-le la PE-na in-ten-TAR-lo. | conversation: Ha ha! That's true. But it's worth trying. |  |
+| `d8999c653e` | quizás cambio de opinión. ¡pero solo por la comida! | ki-SAS KAM-byo de o-pi-NYON. ¡PE-ro SO-lo por la ko-MI-da! | conversation: Maybe I'll change my mind. But only for the food! |  |
+
+## Unit 44 · If I could
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `0ff817e74f` | si tuviera tiempo, iría | si tu-BYE-ra TYEM-po, i-RI-a | if I had time, I would go |  |
+| `e6ee18dc3e` | iría | i-RI-a | part of: if I had time, I would go |  |
+| `915082bc7a` | si yo fuera tú | si yo FWE-ra tu | if I were you |  |
+| `94b06f973a` | fuera tú | FWE-ra tu | part of: if I were you |  |
+| `0722da750d` | me gustaría viajar más | me gus-ta-RI-a bya-HAR mas | I'd like to travel more |  |
+| `2f04e85dc5` | viajar más | bya-HAR mas | part of: I'd like to travel more |  |
+| `212425d146` | ¿qué harías tú? | ¿ke a-RI-as tu? | what would you do? |  |
+| `e05d66a802` | harías tú? | a-RI-as tu? | part of: what would you do? |  |
+| `488321e9f4` | si pudiera, viviría aquí | si pu-DYE-ra, bi-bi-RI-a a-KI | if I could, I would live here |  |
+| `648054a8a6` | viviría aquí | bi-bi-RI-a a-KI | part of: if I could, I would live here |  |
+| `c62715dc3a` | ojalá pudiera ir | o-ha-LA pu-DYE-ra ir | I wish I could go |  |
+| `25bfbf91db` | pudiera ir | pu-DYE-ra ir | part of: I wish I could go |  |
+| `4918701b33` | deberías descansar | de-be-RI-as des-kan-SAR | you should rest |  |
+| `52a9a2ad7e` | podríamos ir juntos | po-DRI-a-mos ir HUN-tos | we could go together |  |
+| `d6c6f1ad2f` | ir juntos | ir HUN-tos | part of: we could go together |  |
+| `daad9818e4` | si me hubieras dicho | si me u-BYE-ras DI-cho | if you had told me |  |
+| `408c398f11` | me hubieras dicho | me u-BYE-ras DI-cho | part of: if you had told me |  |
+| `03a8f4b4cd` | habría sido mejor | a-BRI-a SI-do me-HOR | it would have been better |  |
+| `2c0ffe7f25` | sido mejor | SI-do me-HOR | part of: it would have been better |  |
+| `b059864349` | si hace sol, vamos al parque | si A-se sol, BA-mos al PAR-ke | if it's sunny, we'll go to the park |  |
+| `64b0c1b6c1` | vamos al parque | BA-mos al PAR-ke | part of: if it's sunny, we'll go to the park |  |
+| `57443732b2` | sería genial | se-RI-a he-NYAL | that would be great |  |
+| `288c795466` | si tuvieras un millón de pesos, ¿qué harías? | si tu-BYE-ras un mi-YON de PE-sos, ¿ke a-RI-as? | conversation: If you had a million pesos, what would you do? |  |
+| `f7a47c956d` | ¡uy! primero, viajaría por todo México. | ¡uy! pri-ME-ro, bya-ha-RI-a por TO-do ME-hi-ko. | conversation: Wow! First, I'd travel all over Mexico. |  |
+| `774f9e3f4d` | ¿y a dónde irías? | ¿i a DON-de i-RI-as? | conversation: And where would you go? |  |
+| `5b38518d4e` | si pudiera, viviría un año en Oaxaca, cerca del mar. | si pu-DYE-ra, bi-bi-RI-a un A-nyo en wa-HA-ka, SER-ka del mar. | conversation: If I could, I'd live in Oaxaca for a year, near the sea. |  |
+| `1cbee31118` | yo que tú, compraría una casa. | yo ke tu, kom-pra-RI-a U-na KA-sa. | conversation: If I were you, I'd buy a house. |  |
+| `53d29d1938` | sería genial. ¿y tú qué harías? | se-RI-a he-NYAL. ¿i tu ke a-RI-as? | conversation: That would be great. And what would you do? |  |
+| `380e2d0fd9` | le compraría una casa a mi mamá. y ayudaría a la gente de mi iglesia. | le kom-pra-RI-a U-na KA-sa a mi ma-MA. i a-yu-da-RI-a a la HEN-te de mi i-GLE-sya. | conversation: I'd buy my mom a house. And I'd help the people from my church. |  |
+| `ded2267f7c` | qué bonito. deberías escribir eso. | ke bo-NI-to. de-be-RI-as es-kri-BIR E-so. | conversation: How nice. You should write that down. |  |
+| `356c92fe8b` | ¿y trabajarías? | ¿i tra-ba-ha-RI-as? | conversation: And would you work? |  |
+| `582296f89b` | sí, pero menos. me gustaría tener más tiempo. | si, PE-ro ME-nos. me gus-ta-RI-a te-NER mas TYEM-po. | conversation: Yes, but less. I'd like to have more time. |  |
+| `0d94dd9429` | pues no tenemos un millón, pero si hace sol el sábado, podríamos ir a la playa. | pwes no te-NE-mos un mi-YON, PE-ro si A-se sol el SA-ba-do, po-DRI-a-mos ir a la PLA-ya. | conversation: Well, we don't have a million, but if it's sunny on Saturday, we could go to the beach. |  |
+| `0f106c796d` | ¡sale! eso sí se puede. | ¡SA-le! E-so si se PWE-de. | conversation: Deal! That we can do. |  |
+
+## Unit 45 · Renting a place
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `4d25a112db` | busco un departamento | BUS-ko un de-par-ta-MEN-to | I'm looking for an apartment |  |
+| `4bfdf1e72c` | un departamento | un de-par-ta-MEN-to | part of: I'm looking for an apartment |  |
+| `c4bcc6e4be` | ¿cuánto es la renta al mes? | ¿KWAN-to es la RREN-ta al mes? | how much is the rent per month? |  |
+| `844a2ad7f3` | la renta al mes? | la RREN-ta al mes? | part of: how much is the rent per month? |  |
+| `ac30cd017a` | ¿está amueblado? | ¿es-TA a-mwe-BLA-do? | is it furnished? |  |
+| `6e977308ff` | ¿los servicios están incluidos? | ¿los ser-BI-syos es-TAN in-KLWI-dos? | are the utilities included? |  |
+| `e40d02c1d6` | están incluidos? | es-TAN in-KLWI-dos? | part of: are the utilities included? |  |
+| `45c9df82a8` | ¿cuánto piden de depósito? | ¿KWAN-to PI-den de de-PO-si-to? | how much deposit do you need? |  |
+| `d6a80fe78e` | de depósito? | de de-PO-si-to? | part of: how much deposit do you need? |  |
+| `af0d6bd729` | ¿cuándo puedo verlo? | ¿KWAN-do PWE-do BER-lo? | when can I see it? |  |
+| `352a7eefc7` | puedo verlo? | PWE-do BER-lo? | part of: when can I see it? |  |
+| `d51438c210` | tiene dos recámaras | TYE-ne dos rre-KA-ma-ras | it has two bedrooms |  |
+| `9a823a502e` | dos recámaras | dos rre-KA-ma-ras | part of: it has two bedrooms |  |
+| `b1591a194a` | hay mucho ruido | ay MU-cho RRWI-do | it's very noisy |  |
+| `701588ec83` | mucho ruido | MU-cho RRWI-do | part of: it's very noisy |  |
+| `4801c8434b` | ¿aceptan mascotas? | ¿a-SEP-tan mas-KO-tas? | do you allow pets? |  |
+| `0766261ce7` | se descompuso el refri | se des-kom-PU-so el RRE-fri | the fridge broke down |  |
+| `c3ec6c1e2e` | el refri | el RRE-fri | part of: the fridge broke down |  |
+| `ada3e94877` | quiero que lo arreglen | KYE-ro ke lo a-RRE-glen | I want them to fix it |  |
+| `b1be55ce5f` | que lo arreglen | ke lo a-RRE-glen | part of: I want them to fix it |  |
+| `54d5be9311` | quiero leer el contrato antes de firmar | KYE-ro le-ER el kon-TRA-to AN-tes de fir-MAR | I want to read the contract before signing |  |
+| `e023dae1ff` | antes de firmar | AN-tes de fir-MAR | part of: I want to read the contract before signing |  |
+| `88ea73749f` | buenas tardes. llamo por el departamento. ¿todavía está disponible? | BWE-nas TAR-des. YA-mo por el de-par-ta-MEN-to. ¿to-da-BI-a es-TA dis-po-NI-ble? | conversation: Good afternoon. I'm calling about the apartment. Is it still available? |  |
+| `167885aacd` | sí, todavía. tiene dos recámaras y un baño. | si, to-da-BI-a. TYE-ne dos rre-KA-ma-ras i un BA-nyo. | conversation: Yes, still. It has two bedrooms and a bathroom. |  |
+| `c33c4c67de` | nueve mil pesos. y pedimos un mes de depósito. | NWE-be mil PE-sos. i pe-DI-mos un mes de de-PO-si-to. | conversation: Nine thousand pesos. And we ask for one month's deposit. |  |
+| `4018cd791b` | el agua sí. la luz y el gas, no. | el A-gwa si. la lus i el gas, no. | conversation: Water, yes. Electricity and gas, no. |  |
+| `66b79dc0bc` | ¿está amueblado? ¿y aceptan mascotas? tengo un gato. | ¿es-TA a-mwe-BLA-do? ¿i a-SEP-tan mas-KO-tas? TEN-go un GA-to. | conversation: Is it furnished? And do you allow pets? I have a cat. |  |
+| `c9b2b6f506` | tiene estufa y refri. un gato está bien, pero perros no. | TYE-ne es-TU-fa i RRE-fri. un GA-to es-TA byen, PE-ro PE-rros no. | conversation: It has a stove and a fridge. A cat is fine, but no dogs. |  |
+| `bb5f6b2d63` | perfecto. ¿es una calle tranquila? me cuesta dormir si hay mucho ruido. | per-FEK-to. ¿es U-na KA-ye tran-KI-la? me KWES-ta dor-MIR si ay MU-cho RRWI-do. | conversation: Perfect. Is it a quiet street? I have trouble sleeping if it's noisy. |  |
+| `018f4e663e` | muy tranquila. ¿quiere venir a verlo? | muy tran-KI-la. ¿KYE-re be-NIR a BER-lo? | conversation: Very quiet. Would you like to come see it? |  |
+| `2fbe61fe70` | sí. ¿puedo verlo mañana en la tarde? | si. ¿PWE-do BER-lo ma-NYA-na en la TAR-de? | conversation: Yes. Can I see it tomorrow afternoon? |  |
+| `bf89f356cd` | claro, a las cinco. le mando la dirección por WhatsApp. | KLA-ro, a las SIN-ko. le MAN-do la di-rek-SYON por WATS-ap. | conversation: Of course, at five. I'll send you the address on WhatsApp. |  |
+
+## Unit 46 · Work and interviews
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `2717bca5f1` | busco trabajo | BUS-ko tra-BA-ho | I'm looking for work |  |
+| `36309edfdf` | tengo una entrevista mañana | TEN-go U-na en-tre-BIS-ta ma-NYA-na | I have an interview tomorrow |  |
+| `c21e25bf07` | una entrevista mañana | U-na en-tre-BIS-ta ma-NYA-na | part of: I have an interview tomorrow |  |
+| `0082065d60` | tengo experiencia en ventas | TEN-go eks-pe-RYEN-sya en BEN-tas | I have experience in sales |  |
+| `00d24824ee` | en ventas | en BEN-tas | part of: I have experience in sales |  |
+| `6d77bcffc4` | trabajé tres años en un banco | tra-ba-HE tres A-nyos en un BAN-ko | I worked at a bank for three years |  |
+| `9e3d029f2b` | en un banco | en un BAN-ko | part of: I worked at a bank for three years |  |
+| `f47b4055bd` | aprendo rápido | a-PREN-do RRA-pi-do | I learn fast |  |
+| `709835a33d` | ¿cuál es el horario? | ¿kwal es el o-RA-ryo? | what are the working hours? |  |
+| `b8c87947c4` | el horario? | el o-RA-ryo? | part of: what are the working hours? |  |
+| `114a0caf49` | ¿cuánto pagan? | ¿KWAN-to PA-gan? | how much do they pay? |  |
+| `348363f84a` | me llevo bien con la gente | me YE-bo byen kon la HEN-te | I get along well with people |  |
+| `7c65d39aa1` | con la gente | kon la HEN-te | part of: I get along well with people |  |
+| `1534019f16` | ¿cuándo podría empezar? | ¿KWAN-do po-DRI-a em-pe-SAR? | when could I start? |  |
+| `a9e71b7585` | podría empezar? | po-DRI-a em-pe-SAR? | part of: when could I start? |  |
+| `70b0a74d0a` | renuncié a mi trabajo | rre-nun-SYE a mi tra-BA-ho | I quit my job |  |
+| `8509ffd10d` | a mi trabajo | a mi tra-BA-ho | part of: I quit my job |  |
+| `68192b7920` | tenemos una junta a las diez | te-NE-mos U-na HUN-ta a las dyes | we have a meeting at ten |  |
+| `132b53fd75` | a las diez | a las dyes | part of: we have a meeting at ten |  |
+| `26fd10878a` | estoy a cargo de un equipo | es-TOY a KAR-go de un e-KI-po | I'm in charge of a team |  |
+| `5fa14ccf3d` | de un equipo | de un e-KI-po | part of: I'm in charge of a team |  |
+| `9a50d55e36` | buenos días. siéntese, por favor. cuénteme de usted. | BWE-nos DI-as. SYEN-te-se, por fa-BOR. KWEN-te-me de us-TED. | conversation: Good morning. Sit down, please. Tell me about yourself. |  |
+| `15dbf84fd7` | gracias. trabajé tres años en un hotel y tengo experiencia en ventas. | GRA-syas. tra-ba-HE tres A-nyos en un o-TEL i TEN-go eks-pe-RYEN-sya en BEN-tas. | conversation: Thank you. I worked at a hotel for three years and I have experience in sales. |  |
+| `e151b74b0e` | ¿y por qué quiere trabajar con nosotros? | ¿i por KE KYE-re tra-ba-HAR kon no-SO-tros? | conversation: And why do you want to work with us? |  |
+| `dceb271581` | porque me llevo bien con la gente y me gusta ayudar. | POR-ke me YE-bo byen kon la HEN-te i me GUS-ta a-yu-DAR. | conversation: Because I get along well with people and I like to help. |  |
+| `cf4704108c` | muy bien. ¿habla inglés? | muy byen. ¿A-bla in-GLES? | conversation: Very good. Do you speak English? |  |
+| `b10cbb535d` | sí, y español. todavía cometo errores, pero aprendo rápido. | si, i es-pa-NYOL. to-da-BI-a ko-ME-to e-RRO-res, PE-ro a-PREN-do RRA-pi-do. | conversation: Yes, and Spanish. I still make mistakes, but I learn fast. |  |
+| `f7bf0eabb6` | habla muy bien. ¿por qué renunció a su trabajo? | A-bla muy byen. ¿por KE rre-nun-SYO a su tra-BA-ho? | conversation: You speak very well. Why did you quit your job? |  |
+| `c1b15bee6e` | porque me mudé a esta ciudad. ¿cuál es el horario? | POR-ke me mu-DE a ES-ta syu-DAD. ¿kwal es el o-RA-ryo? | conversation: Because I moved to this city. What are the working hours? |  |
+| `c80c146e6b` | de ocho a cuatro, de lunes a viernes. a veces, un sábado. | de O-cho a KWA-tro, de LU-nes a BYER-nes. a BE-ses, un SA-ba-do. | conversation: From eight to four, Monday to Friday. Sometimes, a Saturday. |  |
+| `5f25ff15a5` | me parece bien. ¿y cuánto pagan? | me pa-RE-se byen. ¿i KWAN-to PA-gan? | conversation: That sounds good. And how much do you pay? |  |
+| `c741a4a48f` | doce mil al mes para empezar. ¿cuándo podría empezar usted? | DO-se mil al mes PA-ra em-pe-SAR. ¿KWAN-do po-DRI-a em-pe-SAR us-TED? | conversation: Twelve thousand a month to start. When could you start? |  |
+| `f3f1f5998c` | la próxima semana, si quieren. | la PROK-si-ma se-MA-na, si KYE-ren. | conversation: Next week, if you like. |  |
+| `2231f82ea5` | perfecto. le avisamos mañana. | per-FEK-to. le a-bi-SA-mos ma-NYA-na. | conversation: Perfect. We'll let you know tomorrow. |  |
+
+## Unit 47 · When something is wrong
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e0388da3e0` | quisiera hablar con el gerente | ki-SYE-ra a-BLAR kon el he-REN-te | I'd like to speak to the manager |  |
+| `26a7dc668e` | con el gerente | kon el he-REN-te | part of: I'd like to speak to the manager |  |
+| `074ccea9ed` | tengo una queja | TEN-go U-na KE-ha | I have a complaint |  |
+| `8cb8d1a63f` | una queja | U-na KE-ha | part of: I have a complaint |  |
+| `6d5e0bee4c` | esto no es lo que pedí | ES-to no es lo ke pe-DI | this isn't what I ordered |  |
+| `6754c5da5b` | lo que pedí | lo ke pe-DI | part of: this isn't what I ordered |  |
+| `84cdffc7dd` | lo que quiero |  | example in the note for: this isn't what I ordered |  |
+| `145d5331b4` | me cobraron de más | me ko-BRA-ron de mas | they charged me too much |  |
+| `7334e6ddde` | de más | de mas | part of: they charged me too much |  |
+| `81b6014267` | quiero que me devuelvan mi dinero | KYE-ro ke me de-BWEL-ban mi di-NE-ro | I want my money back |  |
+| `eb1cfcd394` | que me devuelvan mi dinero | ke me de-BWEL-ban mi di-NE-ro | part of: I want my money back |  |
+| `eb0d0f8623` | llevo una hora esperando | YE-bo U-na O-ra es-pe-RAN-do | I've been waiting for an hour |  |
+| `513721cfcc` | una hora esperando | U-na O-ra es-pe-RAN-do | part of: I've been waiting for an hour |  |
+| `5ff3fb0b28` | hubo un malentendido | U-bo un ma-len-ten-DI-do | there was a misunderstanding |  |
+| `0b4f24a342` | un malentendido | un ma-len-ten-DI-do | part of: there was a misunderstanding |  |
+| `417d43b73d` | ¿me lo puede cambiar? | ¿me lo PWE-de kam-BYAR? | can you exchange it for me? |  |
+| `95ae95541e` | puede cambiar? | PWE-de kam-BYAR? | part of: can you exchange it for me? |  |
+| `cfb24513df` | llegó roto | ye-GO RRO-to | it arrived broken |  |
+| `ce058af709` | aquí tengo el recibo | a-KI TEN-go el rre-SI-bo | I have the receipt here |  |
+| `3d9fe7ff10` | el recibo | el rre-SI-bo | part of: I have the receipt here |  |
+| `d53022af4a` | ¿cómo lo podemos resolver? | ¿KO-mo lo po-DE-mos rre-sol-BER? | how can we solve it? |  |
+| `41512bbf29` | podemos resolver? | po-DE-mos rre-sol-BER? | part of: how can we solve it? |  |
+| `2f23496de2` | gracias por su paciencia | GRA-syas por su pa-SYEN-sya | thank you for your patience |  |
+| `0ac8f10440` | por su paciencia | por su pa-SYEN-sya | part of: thank you for your patience |  |
+| `efb86b58de` | buenas tardes, ¿en qué le puedo ayudar? | BWE-nas TAR-des, ¿en ke le PWE-do a-yu-DAR? | conversation: Good afternoon, how can I help you? |  |
+| `a382ecd8bf` | buenas tardes. compré estos audífonos ayer y no funcionan. | BWE-nas TAR-des. kom-PRE ES-tos aw-DI-fo-nos a-YER i no fun-SYO-nan. | conversation: Good afternoon. I bought these headphones yesterday and they don't work. |  |
+| `cb95cdc98d` | qué raro. ¿los cargó? | ke RRA-ro. ¿los kar-GO? | conversation: How strange. Did you charge them? |  |
+| `7f8de82238` | sí, toda la noche. aquí tengo el recibo. | si, TO-da la NO-che. a-KI TEN-go el rre-SI-bo. | conversation: Yes, all night. I have the receipt here. |  |
+| `ad5382f614` | a ver… mire, este no es el recibo de los audífonos. | a ber… MI-re, ES-te no es el rre-SI-bo de los aw-DI-fo-nos. | conversation: Let's see… look, this isn't the receipt for the headphones. |  |
+| `e0708b6b54` | ay, perdón. es este. y creo que también me cobraron de más. | ay, per-DON. es ES-te. i KRE-o ke tam-BYEN me ko-BRA-ron de mas. | conversation: Oh, sorry. It's this one. And I think they also charged me too much. |  |
+| `3bba1a206e` | tiene razón, hubo un error. una disculpa. | TYE-ne rra-SON, U-bo un e-RROR. U-na dis-KUL-pa. | conversation: You're right, there was a mistake. My apologies. |  |
+| `8216a98687` | no se preocupe. ¿cómo lo podemos resolver? | no se pre-o-KU-pe. ¿KO-mo lo po-DE-mos rre-sol-BER? | conversation: Don't worry. How can we solve it? |  |
+| `af22f353f0` | se los cambio por unos nuevos, o le devuelvo su dinero. | se los KAM-byo por U-nos NWE-bos, o le de-BWEL-bo su di-NE-ro. | conversation: I'll exchange them for new ones, or I'll give you your money back. |  |
+| `16074fe541` | prefiero que me los cambie, por favor. | pre-FYE-ro ke me los KAM-bye, por fa-BOR. | conversation: I'd rather you exchange them, please. |  |
+| `e797de5494` | claro que sí. aquí tiene. gracias por su paciencia. | KLA-ro ke si. a-KI TYE-ne. GRA-syas por su pa-SYEN-sya. | conversation: Of course. Here you are. Thank you for your patience. |  |
+| `7f2c9d0d93` | gracias a usted. ¡ojalá que estos funcionen! | GRA-syas a us-TED. ¡o-ha-LA ke ES-tos fun-SYO-nen! | conversation: Thank you. I hope these work! |  |
+
+## Unit 48 · At the doctor's
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `0ba1624b37` | tengo una cita con el doctor | TEN-go U-na SI-ta kon el dok-TOR | I have an appointment with the doctor |  |
+| `264317df7e` | con el doctor | kon el dok-TOR | part of: I have an appointment with the doctor |  |
+| `5f4c2edc03` | ¿desde cuándo le duele? | ¿DES-de KWAN-do le DWE-le? | how long has it been hurting? (a doctor asks) |  |
+| `ba56917387` | le duele? | le DWE-le? | part of: how long has it been hurting? (a doctor asks) |  |
+| `22ed39d6fa` | me duele desde ayer | me DWE-le DES-de a-YER | it's been hurting since yesterday |  |
+| `cd3e028e37` | desde ayer | DES-de a-YER | part of: it's been hurting since yesterday |  |
+| `b7435fb2fc` | tengo tos y fiebre | TEN-go tos i FYE-bre | I have a cough and a fever |  |
+| `9edfb8fa76` | tos y fiebre | tos i FYE-bre | part of: I have a cough and a fever |  |
+| `4691ba7173` | estoy mareado | es-TOY ma-re-A-do | I'm dizzy |  |
+| `b5c87e55aa` | me torcí el tobillo | me tor-SI el to-BI-yo | I twisted my ankle |  |
+| `eb1a37a2df` | el tobillo | el to-BI-yo | part of: I twisted my ankle |  |
+| `78065f3a92` | me cuesta respirar | me KWES-ta rres-pi-RAR | I have trouble breathing |  |
+| `b698581c5a` | cuesta respirar | KWES-ta rres-pi-RAR | part of: I have trouble breathing |  |
+| `a3f3f1a4f6` | me cuesta entender |  | example in the note for: I have trouble breathing |  |
+| `3500840424` | ¿es grave? | ¿es GRA-be? | is it serious? |  |
+| `9677b9c970` | tome una pastilla cada ocho horas | TO-me U-na pas-TI-ya KA-da O-cho O-ras | take one pill every eight hours |  |
+| `f1dc5ee19d` | cada ocho horas | KA-da O-cho O-ras | part of: take one pill every eight hours |  |
+| `ff0982e326` | estoy tomando antibióticos | es-TOY to-MAN-do an-ti-BYO-ti-kos | I'm taking antibiotics |  |
+| `2852b917f4` | tomando antibióticos | to-MAN-do an-ti-BYO-ti-kos | part of: I'm taking antibiotics |  |
+| `7ce3500c5c` | me siento mucho mejor | me SYEN-to MU-cho me-HOR | I feel much better |  |
+| `8b38a0dcb9` | mucho mejor | MU-cho me-HOR | part of: I feel much better |  |
+| `3aa6eb6ec5` | tengo seguro médico | TEN-go se-GU-ro ME-di-ko | I have health insurance |  |
+| `7af55b962c` | seguro médico | se-GU-ro ME-di-ko | part of: I have health insurance |  |
+| `4fbbf83207` | pase, por favor. ¿qué le pasa? | PA-se, por fa-BOR. ¿ke le PA-sa? | conversation: Come in, please. What's the matter? |  |
+| `6923fe7d07` | me siento muy mal, doctor. tengo tos y fiebre. | me SYEN-to muy mal, dok-TOR. TEN-go tos i FYE-bre. | conversation: I feel very bad, doctor. I have a cough and a fever. |  |
+| `ff5389897a` | ¿desde cuándo? | ¿DES-de KWAN-do? | conversation: Since when? |  |
+| `b61036b6b3` | desde el lunes. y ayer estaba mareado. | DES-de el LU-nes. i a-YER es-TA-ba ma-re-A-do. | conversation: Since Monday. And yesterday I was dizzy. |  |
+| `1515b11ea2` | ¿le duele la garganta? abra la boca, por favor. | ¿le DWE-le la gar-GAN-ta? A-bra la BO-ka, por fa-BOR. | conversation: Does your throat hurt? Open your mouth, please. |  |
+| `50f8db66c3` | sí, y me cuesta dormir. ¿es grave? | si, i me KWES-ta dor-MIR. ¿es GRA-be? | conversation: Yes, and I have trouble sleeping. Is it serious? |  |
+| `fbc6bc38fc` | no, es una infección. ¿es alérgica a alguna medicina? | no, es U-na in-fek-SYON. ¿es a-LER-hi-ka a al-GU-na me-di-SI-na? | conversation: No, it's an infection. Are you allergic to any medicine? |  |
+| `57759ae0bb` | no, a ninguna. | no, a nin-GU-na. | conversation: No, none. |  |
+| `ae90c0d74d` | bien. tome una pastilla cada ocho horas, por siete días. | byen. TO-me U-na pas-TI-ya KA-da O-cho O-ras, por SYE-te DI-as. | conversation: Good. Take one pill every eight hours, for seven days. |  |
+| `fe42dd2ef2` | ¿puedo ir a trabajar? | ¿PWE-do ir a tra-ba-HAR? | conversation: Can I go to work? |  |
+| `75552c42ed` | es mejor que descanse unos días. y tome mucha agua. | es me-HOR ke des-KAN-se U-nos DI-as. i TO-me MU-cha A-gwa. | conversation: You'd better rest for a few days. And drink a lot of water. |  |
+| `a2cf9306ad` | muchas gracias. ¿cuándo tengo que regresar? | MU-chas GRA-syas. ¿KWAN-do TEN-go ke rre-gre-SAR? | conversation: Thank you very much. When do I have to come back? |  |
+| `c49ab25b91` | si no se siente mejor en tres días, llámeme. | si no se SYEN-te me-HOR en tres DI-as, YA-me-me. | conversation: If you don't feel better in three days, call me. |  |
+
+## Unit 49 · What did they say?
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `65e2dac6d7` | me dijo que sí | me DI-ho ke si | he told me yes |  |
+| `04d245aaf4` | dijo que venía | DI-ho ke be-NI-a | he said he was coming |  |
+| `e751305910` | que venía | ke be-NI-a | part of: he said he was coming |  |
+| `55242f42f1` | me preguntó si quería ir | me pre-gun-TO si ke-RI-a ir | she asked me if I wanted to go |  |
+| `57f4c71a88` | si quería ir | si ke-RI-a ir | part of: she asked me if I wanted to go |  |
+| `fc8bd1e2da` | le dije la verdad | le DI-he la ber-DAD | I told him the truth |  |
+| `b9aa3a59ed` | la verdad | la ber-DAD | part of: I told him the truth |  |
+| `232892ec82` | me contaron que te casaste | me kon-TA-ron ke te ka-SAS-te | I heard that you got married |  |
+| `a910062c8b` | que te casaste | ke te ka-SAS-te | part of: I heard that you got married |  |
+| `f80e63f999` | ¿qué te dijo? | ¿ke te DI-ho? | what did he tell you? |  |
+| `aa9318e096` | me pidió que lo esperara | me pi-DYO ke lo es-pe-RA-ra | he asked me to wait for him |  |
+| `f6ee013468` | que lo esperara | ke lo es-pe-RA-ra | part of: he asked me to wait for him |  |
+| `8c6a9f71db` | según ella | se-GUN E-ya | according to her |  |
+| `d6bef33b52` | no le digas a nadie | no le DI-gas a NA-dye | don't tell anyone |  |
+| `ef6bdc0ce3` | a nadie | a NA-dye | part of: don't tell anyone |  |
+| `1a6f18040c` | te lo prometo | te lo pro-ME-to | I promise you |  |
+| `2b2c31141d` | lo prometo | lo pro-ME-to | part of: I promise you |  |
+| `833407f251` | es un secreto | es un se-KRE-to | it's a secret |  |
+| `41b7793384` | un secreto | un se-KRE-to | part of: it's a secret |  |
+| `364c02cbf5` | me avisas | me a-BI-sas | let me know |  |
+| `e4a1fa4616` | ¿ya sabes? Carlos me contó que se va a casar. | ¿ya SA-bes? KAR-los me kon-TO ke se ba a ka-SAR. | conversation: Have you heard? Carlos told me he's getting married. |  |
+| `a0c602dbe8` | ¡no manches! ¿cuándo te dijo? | ¡no MAN-ches! ¿KWAN-do te DI-ho? | conversation: No way! When did he tell you? |  |
+| `d69e1bdd90` | ayer. me pidió que no le dijera a nadie. | a-YER. me pi-DYO ke no le di-HE-ra a NA-dye. | conversation: Yesterday. He asked me not to tell anyone. |  |
+| `bc8b223422` | ¡pero me lo estás diciendo a mí! | ¡PE-ro me lo es-TAS di-SYEN-do a mi! | conversation: But you're telling me! |  |
+| `f42d538190` | bueno, a ti sí. pero es un secreto. no le digas a Lucía. | BWE-no, a ti si. PE-ro es un se-KRE-to. no le DI-gas a lu-SI-a. | conversation: Well, you, yes. But it's a secret. Don't tell Lucía. |  |
+| `fa5759694c` | te lo prometo. ¿y qué dijo su mamá? | te lo pro-ME-to. ¿i ke DI-ho su ma-MA? | conversation: I promise. And what did his mom say? |  |
+| `0c19d55485` | dijo que estaba muy contenta, pero que quería conocer a la novia. | DI-ho ke es-TA-ba muy kon-TEN-ta, PE-ro ke ke-RI-a ko-no-SER a la NO-bya. | conversation: She said she was very happy, but that she wanted to meet the bride. |  |
+| `fdccc5a266` | ¿no la conoce? | ¿no la ko-NO-se? | conversation: She hasn't met her? |  |
+| `1b54478517` | no. según Carlos, su mamá siempre está ocupada. | no. se-GUN KAR-los, su ma-MA SYEM-pre es-TA o-ku-PA-da. | conversation: No. According to Carlos, his mom is always busy. |  |
+| `f79fe01247` | ¿y cuándo es la boda? | ¿i KWAN-do es la BO-da? | conversation: And when is the wedding? |  |
+| `2d75af8cb0` | me dijo que en mayo. nos va a invitar a los dos. | me DI-ho ke en MA-yo. nos ba a in-bi-TAR a los dos. | conversation: He told me in May. He's going to invite us both. |  |
+| `52ce7c5660` | ¡qué emoción! si sabes algo más, me avisas. | ¡ke e-mo-SYON! si SA-bes AL-go mas, me a-BI-sas. | conversation: How exciting! If you hear anything more, let me know. |  |
+
+## Unit 50 · Sharing your faith
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `b69a0753be` | Jesús cambió mi vida | he-SUS kam-BYO mi BI-da | Jesus changed my life |  |
+| `6d5b1a69f5` | cambió mi vida | kam-BYO mi BI-da | part of: Jesus changed my life |  |
+| `305c6cf040` | antes me sentía solo | AN-tes me sen-TI-a SO-lo | I used to feel alone |  |
+| `f84d574e19` | me sentía solo | me sen-TI-a SO-lo | part of: I used to feel alone |  |
+| `e4246b228c` | confío en Dios | kon-FI-o en dyos | I trust in God |  |
+| `fe6621b1dd` | en Dios | en dyos | part of: I trust in God |  |
+| `3b0e217243` | ¿cómo puedo orar por ti? | ¿KO-mo PWE-do o-RAR por ti? | how can I pray for you? |  |
+| `4675cbc092` | puedo orar por ti? | PWE-do o-RAR por ti? | part of: how can I pray for you? |  |
+| `298d4cfd78` | estoy orando por tu familia | es-TOY o-RAN-do por tu fa-MI-lya | I'm praying for your family |  |
+| `0e6c8a0b14` | por tu familia | por tu fa-MI-lya | part of: I'm praying for your family |  |
+| `788400fd4e` | que Dios te dé paz | ke dyos te de pas | may God give you peace |  |
+| `5e495e09f3` | te dé paz | te de pas | part of: may God give you peace |  |
+| `d76da8f43d` | Dios nunca me ha dejado | dyos NUN-ka me a de-HA-do | God has never left me |  |
+| `d0d2324ab6` | me ha dejado | me a de-HA-do | part of: God has never left me |  |
+| `4e5da3ca04` | ¿quieres venir a la iglesia conmigo? | ¿KYE-res be-NIR a la i-GLE-sya kon-MI-go? | do you want to come to church with me? |  |
+| `2829ff1f31` | a la iglesia conmigo? | a la i-GLE-sya kon-MI-go? | part of: do you want to come to church with me? |  |
+| `cc3ffee289` | este versículo me ayuda mucho | ES-te ber-SI-ku-lo me a-YU-da MU-cho | this verse helps me a lot |  |
+| `59a40953a4` | me ayuda mucho | me a-YU-da MU-cho | part of: this verse helps me a lot |  |
+| `1dc5a819e6` | Señor, te damos gracias | se-NYOR, te DA-mos GRA-syas | Lord, we thank you |  |
+| `1b520e5a0f` | te damos gracias | te DA-mos GRA-syas | part of: Lord, we thank you |  |
+| `528c8850ec` | perdónanos | per-DO-na-nos | forgive us |  |
+| `795549bbd5` | en el nombre de Jesús | en el NOM-bre de he-SUS | in the name of Jesus |  |
+| `54e4a3f9da` | de Jesús | de he-SUS | part of: in the name of Jesus |  |
+| `bd6c384d79` | hola, creo que no nos conocemos. ¿es tu primera vez aquí? | O-la, KRE-o ke no nos ko-no-SE-mos. ¿es tu pri-ME-ra bes a-KI? | conversation: Hi, I don't think we've met. Is it your first time here? |  |
+| `20268cb0ad` | sí, me invitó una amiga. me gustó mucho la música. | si, me in-bi-TO U-na a-MI-ga. me gus-TO MU-cho la MU-si-ka. | conversation: Yes, a friend invited me. I really liked the music. |  |
+| `76062127c6` | qué bueno que viniste. yo llegué hace cinco años. | ke BWE-no ke bi-NIS-te. yo ye-GE A-se SIN-ko A-nyos. | conversation: I'm glad you came. I came five years ago. |  |
+| `60ea650471` | ¿y por qué viniste? | ¿i por KE bi-NIS-te? | conversation: And why did you come? |  |
+| `feb9fcedc2` | antes me sentía muy solo. un amigo oró por mí, y Jesús cambió mi vida. | AN-tes me sen-TI-a muy SO-lo. un a-MI-go o-RO por mi, i he-SUS kam-BYO mi BI-da. | conversation: I used to feel very alone. A friend prayed for me, and Jesus changed my life. |  |
+| `fcba8de539` | qué bonito. yo también creo en Dios, pero a veces es difícil. | ke bo-NI-to. yo tam-BYEN KRE-o en dyos, PE-ro a BE-ses es di-FI-sil. | conversation: That's beautiful. I believe in God too, but sometimes it's hard. |  |
+| `363c5d3b23` | sí. pero Dios nunca me ha dejado. ¿puedo orar por ti? | si. PE-ro dyos NUN-ka me a de-HA-do. ¿PWE-do o-RAR por ti? | conversation: Yes. But God has never left me. May I pray for you? |  |
+| `132405f539` | claro. mi papá está enfermo. | KLA-ro. mi pa-PA es-TA en-FER-mo. | conversation: Of course. My dad is sick. |  |
+| `ca23561cc8` | Señor, te pedimos por su papá. dale salud, y dale paz a su familia. en el nombre de Jesús, amén. | se-NYOR, te pe-DI-mos por su pa-PA. DA-le sa-LUD, i DA-le pas a su fa-MI-lya. en el NOM-bre de he-SUS, a-MEN. | conversation: Lord, we pray for this father. Give him health, and give his family peace. In the name of Jesus, amen. |  |
+| `09a512ce7f` | amén. muchas gracias, de verdad. | a-MEN. MU-chas GRA-syas, de ber-DAD. | conversation: Amen. Thank you very much, really. |  |
+| `417861d481` | de nada. ¿quieres venir a comer con nosotros? | de NA-da. ¿KYE-res be-NIR a ko-MER kon no-SO-tros? | conversation: You're welcome. Do you want to come eat with us? |  |
+| `c5df8f4341` | me encantaría. | me en-kan-ta-RI-a. | conversation: I'd love to. |  |
+
 ## The alphabet
 
 | File name | Spanish | Pronunciation | Meaning | Recorded |
@@ -944,3 +1418,16 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `58eec6f4b1` | un señor dijo: "¿es su cartera?" | un se-NYOR DI-ho: "¿es su kar-TE-ra?" | The lost wallet: A man said: “Is this your wallet?” |  |
 | `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡si! ¡GRA-syas!", DI-ho lu-PI-ta. | The lost wallet: “Yes! Thank you!” said Lupita. |  |
 | `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL es-TA-ba kon-TEN-ta. "¡GRA-syas a dyos!" | The lost wallet: In the end she was happy. “Thank God!” |  |
+| `75ea4232f9` | se renta departamento en el centro, cerca del metro. | se RREN-ta de-par-ta-MEN-to en el SEN-tro, SER-ka del ME-tro. | Apartment for rent: Apartment for rent downtown, near the metro. |  |
+| `1a95d7ecd8` | dos recámaras, un baño y cocina con estufa y refri. | dos rre-KA-ma-ras, un BA-nyo i ko-SI-na kon es-TU-fa i RRE-fri. | Apartment for rent: Two bedrooms, one bathroom, and a kitchen with stove and fridge. |  |
+| `6c301f9db6` | renta: ocho mil pesos al mes, más un mes de depósito. | RREN-ta: O-cho mil PE-sos al mes, mas un mes de de-PO-si-to. | Apartment for rent: Rent: eight thousand pesos a month, plus one month's deposit. |  |
+| `8c17aae4ad` | el agua está incluida; la luz y el internet, no. | el A-gwa es-TA in-KLWI-da; la lus i el in-ter-NET, no. | Apartment for rent: Water is included; electricity and internet are not. |  |
+| `c6d84314d5` | no se aceptan mascotas. | no se a-SEP-tan mas-KO-tas. | Apartment for rent: No pets. |  |
+| `108107be39` | para verlo, llame después de las seis de la tarde. | PA-ra BER-lo, YA-me des-PWES de las seys de la TAR-de. | Apartment for rent: To see it, call after six in the evening. |  |
+| `614ee12df9` | Mateo iba en el camión cuando vio una cartera en el piso. | ma-TE-o I-ba en el ka-MYON KWAN-do byo U-na kar-TE-ra en el PI-so. | The wallet: Mateo was on the bus when he saw a wallet on the floor. |  |
+| `571927ef68` | adentro había mucho dinero y la foto de una familia. | a-DEN-tro a-BI-a MU-cho di-NE-ro i la FO-to de U-na fa-MI-lya. | The wallet: Inside there was a lot of money and a photo of a family. |  |
+| `78e5ed075c` | un amigo le dijo: yo que tú, no diría nada. | un a-MI-go le DI-ho: yo ke tu, no di-RI-a NA-da. | The wallet: A friend told him: if I were you, I wouldn't say anything. |  |
+| `b0461cde1c` | pero Mateo buscó la dirección y fue a la casa esa misma noche. | PE-ro ma-TE-o bus-KO la di-rek-SYON i fwe a la KA-sa E-sa MIS-ma NO-che. | The wallet: But Mateo looked for the address and went to the house that same night. |  |
+| `82407b2834` | abrió una señora. cuando vio la cartera, empezó a llorar. | a-BRYO U-na se-NYO-ra. KWAN-do byo la kar-TE-ra, em-pe-SO a yo-RAR. | The wallet: A lady opened. When she saw the wallet, she began to cry. |  |
+| `33985df263` | le contó que era el dinero para la operación de su hijo. | le kon-TO ke E-ra el di-NE-ro PA-ra la o-pe-ra-SYON de su I-ho. | The wallet: She told him it was the money for her son's operation. |  |
+| `b4ade823ff` | le preguntó cómo le podía pagar. él dijo: con un café. | le pre-gun-TO KO-mo le po-DI-a pa-GAR. el DI-ho: kon un ka-FE. | The wallet: She asked him how she could repay him. He said: with a coffee. |  |

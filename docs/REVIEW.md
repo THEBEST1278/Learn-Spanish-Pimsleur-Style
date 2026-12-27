@@ -44,3 +44,15 @@ These are the phrases the author is least sure of:
 | `sunscreen` | *bloqueador* is the Mexican word? |
 | `okay` | *¡órale!*: is "okay, sure" a fair meaning? |
 | Pronunciation | The guide writes *ll* and *y* as *y*, and *z* and *ce/ci* as *s*. Good defaults? |
+| `grandma-cooked` | *mi abuela cocinaba muy rico*: natural for cooking well? |
+| `what-were-you-like` | *¿cómo eras de niño?*: right for "as a child"? |
+| `so-you-know` | *para que sepas*: friendly, or a little rude? |
+| `seems-so` | *me parece que sí* for "I think so", or just *creo que sí*? |
+| `wouldve-been-better` | *habría sido mejor* or *hubiera sido mejor*: which do people say? |
+| `if-were-you` | *si yo fuera tú* or *yo que tú*: which first? |
+| `deposit` | *¿cuánto piden de depósito?*: natural on the phone? |
+| `overcharged` | *me cobraron de más* |
+| `how-solve` | *¿cómo lo podemos resolver?*: polite enough in a store? |
+| `since-when-hurts` | *¿desde cuándo le duele?*: what a doctor asks? |
+| `let-me-know` | *me avisas*: natural at the end of a chat? |
+| `had-done` conversation | *una disculpa*, *ándale*, *¡sale!* and *yo invito* in the B1 conversations: used the right way? |
