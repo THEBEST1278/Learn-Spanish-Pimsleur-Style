@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1188 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1193 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -130,8 +130,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Spanish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `aa5d0afa6b` | quiero | KYE-ro | I want |  |
-| `006f9619a6` | quisiera un agua, por favor | ki-SYE-ra un A-gwa, por fa-BOR | I'd like water, please |  |
+| `558a30f1b9` | le encargo un agua, por favor | le en-KAR-go un A-gwa, por fa-BOR | I'd like water, please |  |
 | `7bd703cd22` | un agua, por favor | un A-gwa, por fa-BOR | part of: I'd like water, please |  |
+| `006f9619a6` | quisiera un agua, por favor |  | example in the note for: I'd like water, please |  |
 | `41cdc98fce` | no quiero | no KYE-ro | I don't want it |  |
 | `2fb92ddcf2` | ¿quieres café? | ¿KYE-res ka-FE? | do you want coffee? |  |
 | `fd3d44f63d` | tengo | TEN-go | I have |  |
@@ -517,7 +518,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3ea6f416da` | soy yo | soy yo | it's me |  |
 | `89dd78f57a` | ¿me escuchas? | ¿me es-KU-chas? | can you hear me? |  |
 | `1cbe606ab1` | no te escucho | no te es-KU-cho | I can't hear you |  |
-| `8f82408f0b` | te llamo luego | te YA-mo LWE-go | I'll call you back |  |
+| `59a253cd68` | ahorita te marco | a-o-RI-ta te MAR-ko | I'll call you back |  |
+| `8f82408f0b` | te llamo luego |  | example in the note for: I'll call you back |  |
 | `5bda2f3d36` | mándame un mensaje | MAN-da-me un men-SA-he | send me a message |  |
 | `88c58bfc5c` | por WhatsApp | por WATS-ap | on WhatsApp |  |
 | `e5f9c84a49` | hablamos luego | a-BLA-mos LWE-go | talk to you later |  |
@@ -525,7 +527,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c10e2f183d` | ¡hola! soy yo. ¿me escuchas? | ¡O-la! soy yo. ¿me es-KU-chas? | conversation: Hi! It's me. Can you hear me? |  |
 | `c7670fffeb` | ¿quién habla? no te escucho. | ¿kyen A-bla? no te es-KU-cho. | conversation: Who's calling? I can't hear you. |  |
 | `05606aa96a` | ¡soy yo, tu amiga! | ¡soy yo, tu a-MI-ga! | conversation: It's me, your friend! |  |
-| `16573ccba8` | ah, perdón. te llamo luego. | a, per-DON. te YA-mo LWE-go. | conversation: Ah, sorry. I'll call you back. |  |
+| `d628623619` | ah, perdón. ahorita te marco. | a, per-DON. a-o-RI-ta te MAR-ko. | conversation: Ah, sorry. I'll call you back. |  |
 | `7396604c4c` | mejor mándame un mensaje por WhatsApp. | me-HOR MAN-da-me un men-SA-he por WATS-ap. | conversation: Better send me a message on WhatsApp. |  |
 | `5e1c65f132` | sale. hablamos luego. | SA-le. a-BLA-mos LWE-go. | conversation: Okay. Talk to you later. |  |
 
@@ -739,6 +741,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4edc2ee496` | perdón, no puedo | per-DON, no PWE-do | sorry, I can't |  |
 | `247bc8bce5` | la próxima | la PROK-si-ma | next time |  |
 | `540a910384` | me apunto | me a-PUN-to | count me in, I'm in |  |
+| `b784de51e6` | confirmo |  | example in the note for: count me in, I'm in |  |
 | `42575ee8bc` | hay una fiesta el sábado. ¿vas a venir? | ay U-na FYES-ta el SA-ba-do. ¿bas a be-NIR? | conversation: There's a party on Saturday. Are you going to come? |  |
 | `609bada862` | ¿quién va? | ¿kyen ba? | conversation: Who's going? |  |
 | `b3e8ffb3cc` | mis amigos. mi hermano también viene. te va a encantar. | mis a-MI-gos. mi er-MA-no tam-BYEN BYE-ne. te ba a en-kan-TAR. | conversation: My friends. My brother is coming too. You're going to love it. |  |
@@ -1082,6 +1085,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e6ee18dc3e` | iría | i-RI-a | part of: if I had time, I would go |  |
 | `915082bc7a` | si yo fuera tú | si yo FWE-ra tu | if I were you |  |
 | `94b06f973a` | fuera tú | FWE-ra tu | part of: if I were you |  |
+| `6118a1d714` | yo que tú |  | example in the note for: if I were you |  |
 | `0722da750d` | me gustaría viajar más | me gus-ta-RI-a bya-HAR mas | I'd like to travel more |  |
 | `2f04e85dc5` | viajar más | bya-HAR mas | part of: I'd like to travel more |  |
 | `212425d146` | ¿qué harías tú? | ¿ke a-RI-as tu? | what would you do? |  |
@@ -1095,7 +1099,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d6c6f1ad2f` | ir juntos | ir HUN-tos | part of: we could go together |  |
 | `daad9818e4` | si me hubieras dicho | si me u-BYE-ras DI-cho | if you had told me |  |
 | `408c398f11` | me hubieras dicho | me u-BYE-ras DI-cho | part of: if you had told me |  |
-| `03a8f4b4cd` | habría sido mejor | a-BRI-a SI-do me-HOR | it would have been better |  |
+| `9dda569dd1` | hubiera sido mejor | u-BYE-ra SI-do me-HOR | it would have been better |  |
 | `2c0ffe7f25` | sido mejor | SI-do me-HOR | part of: it would have been better |  |
 | `b059864349` | si hace sol, vamos al parque | si A-se sol, BA-mos al PAR-ke | if it's sunny, we'll go to the park |  |
 | `64b0c1b6c1` | vamos al parque | BA-mos al PAR-ke | part of: if it's sunny, we'll go to the park |  |
@@ -1104,7 +1108,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f7a47c956d` | ¡uy! primero, viajaría por todo México. | ¡uy! pri-ME-ro, bya-ha-RI-a por TO-do ME-hi-ko. | conversation: Wow! First, I'd travel all over Mexico. |  |
 | `774f9e3f4d` | ¿y a dónde irías? | ¿i a DON-de i-RI-as? | conversation: And where would you go? |  |
 | `5b38518d4e` | si pudiera, viviría un año en Oaxaca, cerca del mar. | si pu-DYE-ra, bi-bi-RI-a un A-nyo en wa-HA-ka, SER-ka del mar. | conversation: If I could, I'd live in Oaxaca for a year, near the sea. |  |
-| `1cbee31118` | yo que tú, compraría una casa. | yo ke tu, kom-pra-RI-a U-na KA-sa. | conversation: If I were you, I'd buy a house. |  |
+| `932c7b2387` | si yo fuera tú, compraría una casa. | si yo FWE-ra tu, kom-pra-RI-a U-na KA-sa. | conversation: If I were you, I'd buy a house. |  |
 | `53d29d1938` | sería genial. ¿y tú qué harías? | se-RI-a he-NYAL. ¿i tu ke a-RI-as? | conversation: That would be great. And what would you do? |  |
 | `380e2d0fd9` | le compraría una casa a mi mamá. y ayudaría a la gente de mi iglesia. | le kom-pra-RI-a U-na KA-sa a mi ma-MA. i a-yu-da-RI-a a la HEN-te de mi i-GLE-sya. | conversation: I'd buy my mom a house. And I'd help the people from my church. |  |
 | `ded2267f7c` | qué bonito. deberías escribir eso. | ke bo-NI-to. de-be-RI-as es-kri-BIR E-so. | conversation: How nice. You should write that down. |  |
@@ -1295,6 +1299,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `833407f251` | es un secreto | es un se-KRE-to | it's a secret |  |
 | `41b7793384` | un secreto | un se-KRE-to | part of: it's a secret |  |
 | `364c02cbf5` | me avisas | me a-BI-sas | let me know |  |
+| `3de543c7ab` | me dices |  | example in the note for: let me know |  |
 | `e4a1fa4616` | ¿ya sabes? Carlos me contó que se va a casar. | ¿ya SA-bes? KAR-los me kon-TO ke se ba a ka-SAR. | conversation: Have you heard? Carlos told me he's getting married. |  |
 | `a0c602dbe8` | ¡no manches! ¿cuándo te dijo? | ¡no MAN-ches! ¿KWAN-do te DI-ho? | conversation: No way! When did he tell you? |  |
 | `d69e1bdd90` | ayer. me pidió que no le dijera a nadie. | a-YER. me pi-DYO ke no le di-HE-ra a NA-dye. | conversation: Yesterday. He asked me not to tell anyone. |  |

@@ -171,7 +171,7 @@ window.SENTENCES = [
   { unit: "what-if", items: [
     ["si tuviera dinero, compraría una casa", "si tu-BYE-ra di-NE-ro, kom-pra-RI-a U-na KA-sa", "If I had money, I would buy a house."],
     ["si pudiera, iría contigo", "si pu-DYE-ra, i-RI-a kon-TI-go", "If I could, I would go with you."],
-    ["yo que tú, no iría", "yo ke tu, no i-RI-a", "If I were you, I wouldn't go."],
+    ["si yo fuera tú, no iría", "si yo FWE-ra tu, no i-RI-a", "If I were you, I wouldn't go."],
     ["deberías hablar con ella", "de-be-RI-as a-BLAR kon E-ya", "You should talk to her."],
     ["me gustaría vivir cerca del mar", "me gus-ta-RI-a bi-BIR SER-ka del mar", "I'd like to live near the sea."],
   ] },

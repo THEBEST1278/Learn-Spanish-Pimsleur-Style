@@ -123,7 +123,7 @@ window.TEXTS = [
   { key: "lost-wallet", level: "B1", after: "he-said", voice: "male", title: "The wallet", kind: "A story", lines: [
     ["Mateo iba en el camión cuando vio una cartera en el piso.", "ma-TE-o I-ba en el ka-MYON KWAN-do byo U-na kar-TE-ra en el PI-so.", "Mateo was on the bus when he saw a wallet on the floor."],
     ["adentro había mucho dinero y la foto de una familia.", "a-DEN-tro a-BI-a MU-cho di-NE-ro i la FO-to de U-na fa-MI-lya.", "Inside there was a lot of money and a photo of a family."],
-    ["un amigo le dijo: yo que tú, no diría nada.", "un a-MI-go le DI-ho: yo ke tu, no di-RI-a NA-da.", "A friend told him: if I were you, I wouldn't say anything."],
+    ["un amigo le dijo: si yo fuera tú, no diría nada.", "un a-MI-go le DI-ho: si yo FWE-ra tu, no di-RI-a NA-da.", "A friend told him: if I were you, I wouldn't say anything."],
     ["pero Mateo buscó la dirección y fue a la casa esa misma noche.", "PE-ro ma-TE-o bus-KO la di-rek-SYON i fwe a la KA-sa E-sa MIS-ma NO-che.", "But Mateo looked for the address and went to the house that same night."],
     ["abrió una señora. cuando vio la cartera, empezó a llorar.", "a-BRYO U-na se-NYO-ra. KWAN-do byo la kar-TE-ra, em-pe-SO a yo-RAR.", "A lady opened. When she saw the wallet, she began to cry."],
     ["le contó que era el dinero para la operación de su hijo.", "le kon-TO ke E-ra el di-NE-ro PA-ra la o-pe-ra-SYON de su I-ho.", "She told him it was the money for her son's operation."],

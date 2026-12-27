@@ -83,7 +83,7 @@ voice (learners can turn this off under More › Settings).
 - **Phase 6:** B1, Units 39 to 50 (how things used to be, what was going on, what had already happened,
   wishes and the subjunctive, opinions, what if, renting a place, work, complaints, the doctor, saying
   what others said, sharing your faith): 144 phrases, 12 longer conversations, 60 new sentences and 5
-  longer texts to read. No native speaker has read this level yet.
+  longer texts to read. A native speaker has checked the phrases we were least sure of; the rest still needs a read.
 
 ## Project layout
 

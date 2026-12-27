@@ -623,6 +623,9 @@ Object.assign(window.LEXICON, {
   "dijo": { en: "(he, she) said", match: ["said"] },
   "estaba": { en: "(he, she) was", match: ["was"] },
   "señor": { en: "a man, a gentleman", match: ["a man"] },
+  "encargo": { en: "I leave to you, I order", match: ["like"] },
+  "marco": { en: "I dial, I call", match: ["call"] },
+  "confirmo": { en: "I confirm, count me in", match: ["count"] },
 });
 
 // Words of the B1 units.
@@ -723,7 +726,7 @@ Object.assign(window.LEXICON, {
   "podríamos": { en: "we could", match: ["could"] },
   "hubieras": { en: "you had (done) (after si…)", match: ["had"] },
   "dicho": { en: "said, told", match: ["told"] },
-  "habría": { en: "(it, he, she) would have; there would be", match: ["would"] },
+  "hubiera": { en: "(it, he, she) had; would have", match: ["would"] },
   "sido": { en: "been", match: ["been"] },
   "parque": { en: "a park", match: ["park"] },
   "sería": { en: "it would be", match: ["would", "be"] },
@@ -805,6 +808,7 @@ Object.assign(window.LEXICON, {
   "prometo": { en: "I promise", match: ["promise"] },
   "secreto": { en: "a secret", match: ["secret"] },
   "avisas": { en: "you let know", match: ["know"] },
+  "dices": { en: "you say, you tell", match: ["know"] },
   "Jesús": { en: "Jesus", match: ["jesus"] },
   "cambió": { en: "(he, she, it) changed", match: ["changed"] },
   "vida": { en: "life", match: ["life"] },
