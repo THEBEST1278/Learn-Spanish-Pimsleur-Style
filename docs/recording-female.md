@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 723 recorded so far.
+For a woman: these are the forms a woman says. 0 of 756 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -923,3 +923,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dcbe4dd31e` | corazón | ko-ra-SON | example for ó: heart |  |
 | `56a08b6dae` | música | MU-si-ka | name of ú (letter) |  |
 | `413b54cff6` | número | NU-me-ro | example for ú: number |  |
+
+## Short texts
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bcd2bfb956` | abierto | a-BYER-to | Signs in town: Open |  |
+| `dc83b01423` | cerrado hoy | se-RRA-do oy | Signs in town: Closed today |  |
+| `0b38ae7555` | salida | sa-LI-da | Signs in town: Exit |  |
+| `1d7f53dfb1` | baño | BA-nyo | Signs in town: Toilet |  |
+| `fb430e74e5` | farmacia | far-MA-sya | Signs in town: Pharmacy |  |
+| `9bc461146a` | ¡hola! me llamo Ana. | ¡O-la! me YA-mo A-na. | Ana introduces herself: Hello! My name is Ana. |  |
+| `6fb98595e2` | vivo en Guadalajara. | BI-bo en gwa-da-la-HA-ra. | Ana introduces herself: I live in Guadalajara. |  |
+| `8bc0ba376f` | tengo treinta años y soy maestra. | TEN-go TREYN-ta A-nyos i soy ma-ES-tra. | Ana introduces herself: I'm thirty, and I'm a teacher. |  |
+| `2fcfaeb639` | estoy casada y tengo dos hijos. | es-TOY ka-SA-da i TEN-go dos I-hos. | Ana introduces herself: I'm married and I have two children. |  |
+| `ed8401b64d` | me gusta la música. | me GUS-ta la MU-si-ka. | Ana introduces herself: I like music. |  |
+| `aa9fae26cf` | por favor, ve al mercado. | por fa-BOR, be al mer-KA-do. | A shopping list: Please go to the market. |  |
+| `1006031f25` | necesitamos pan, leche y huevos. | ne-se-si-TA-mos pan, LE-che i WE-bos. | A shopping list: We need bread, milk and eggs. |  |
+| `025354d241` | y un kilo de jitomates. | i un KI-lo de hi-to-MA-tes. | A shopping list: And a kilo of tomatoes. |  |
+| `57392b7245` | no compres pescado: está muy caro. | no KOM-pres pes-KA-do: es-TA muy KA-ro. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `603930175f` | ¡gracias! nos vemos en la noche. | ¡GRA-syas! nos BE-mos en la NO-che. | A shopping list: Thank you! See you this evening. |  |
+| `6e1a3164f8` | ¡hola! ahora estoy en Oaxaca. | ¡O-la! a-O-ra es-TOY en wa-HA-ka. | A message from Oaxaca: Hi! I'm in Oaxaca now. |  |
+| `d02a87e0e0` | es mi primera vez aquí, y está muy bonito. | es mi pri-ME-ra bes a-KI, i es-TA muy bo-NI-to. | A message from Oaxaca: This is my first time here, and it's very beautiful. |  |
+| `0f0f3b297e` | ayer fui al museo. | a-YER fwi al mu-SE-o. | A message from Oaxaca: Yesterday I went to the museum. |  |
+| `c282defb51` | la comida está muy buena y es barata. | la ko-MI-da es-TA muy BWE-na i es ba-RA-ta. | A message from Oaxaca: The food is very good, and it's cheap. |  |
+| `e98f0fe0d8` | mañana va a llover, entonces me quedo en el hotel. | ma-NYA-na ba a yo-BER, en-TON-ses me KE-do en el o-TEL. | A message from Oaxaca: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `02bbec68eb` | ¡te extraño! | ¡te eks-TRA-nyo! | A message from Oaxaca: I miss you! |  |
+| `05a8be201d` | ¡hola, mi amor! ¿cómo estás hoy? | ¡O-la, mi a-MOR! ¿KO-mo es-TAS oy? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `e1fa37c058` | tu mamá dice que tienes fiebre. | tu ma-MA DI-se ke TYE-nes FYE-bre. | A message from Grandma: Your mum says you have a fever. |  |
+| `71376d0dc3` | toma té y duerme mucho. | TO-ma te i DWER-me MU-cho. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `7fa95e85a7` | no vayas al trabajo mañana. | no BA-yas al tra-BA-ho ma-NYA-na. | A message from Grandma: Don't go to work tomorrow. |  |
+| `311db5dbfe` | oro por ti todos los días. | O-ro por ti TO-dos los DI-as. | A message from Grandma: I pray for you every day. |  |
+| `1e476524a7` | ¡que te mejores! ¡Dios te bendiga! | ¡ke te me-HO-res! ¡dyos te ben-DI-ga! | A message from Grandma: Get well soon. God bless you! |  |
+| `e6034f169e` | un día, Lupita fue al mercado. | un DI-a, lu-PI-ta fwe al mer-KA-do. | The lost wallet: One day Lupita went to the market. |  |
+| `90cc4bf69f` | de repente dijo: "¿dónde está mi cartera?" | de rre-PEN-te DI-ho: "¿DON-de es-TA mi kar-TE-ra?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `7aa03499da` | estaba muy preocupada. | es-TA-ba muy pre-o-ku-PA-da. | The lost wallet: She was very worried. |  |
+| `58eec6f4b1` | un señor dijo: "¿es su cartera?" | un se-NYOR DI-ho: "¿es su kar-TE-ra?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡si! ¡GRA-syas!", DI-ho lu-PI-ta. | The lost wallet: “Yes! Thank you!” said Lupita. |  |
+| `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL es-TA-ba kon-TEN-ta. "¡GRA-syas a dyos!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -602,3 +602,25 @@ window.LEXICON = {
   "él": {"en": "he; him", "match": ["he", "him"]},
   "órale": {"en": "okay! let's do it! wow! (Mexican)", "match": ["okay"]},
 };
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Ana": { en: "Ana (a name)", match: ["ana"] },
+  "ve": { en: "go! (to a friend)", match: ["go"] },
+  "mercado": { en: "a market", match: ["market"] },
+  "necesitamos": { en: "we need", match: ["we need"] },
+  "huevos": { en: "eggs", match: ["eggs"] },
+  "compres": { en: "(don't) buy", match: ["buy"] },
+  "pescado": { en: "fish (to eat)", match: ["fish"] },
+  "buena": { en: "good", match: ["good"] },
+  "barata": { en: "cheap", match: ["cheap"] },
+  "amor": { en: "love, my love", match: [] },
+  "fiebre": { en: "a fever", match: ["a fever"] },
+  "toma": { en: "drink, take", match: ["drink"] },
+  "duerme": { en: "sleep!; (he, she) sleeps", match: ["sleep"] },
+  "vayas": { en: "(don't) go", match: ["go"] },
+  "Lupita": { en: "Lupita (a name, short for Guadalupe)", match: ["lupita"] },
+  "dijo": { en: "(he, she) said", match: ["said"] },
+  "estaba": { en: "(he, she) was", match: ["was"] },
+  "señor": { en: "a man, a gentleman", match: ["a man"] },
+});

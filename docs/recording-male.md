@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 723 of 723 recorded so far.
+For a man: these are the forms a man says. 723 of 739 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -923,3 +923,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dcbe4dd31e` | corazón | ko-ra-SON | example for ó: heart | yes |
 | `56a08b6dae` | música | MU-si-ka | name of ú (letter) | yes |
 | `413b54cff6` | número | NU-me-ro | example for ú: number | yes |
+
+## Short texts
+
+| File name | Spanish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bcd2bfb956` | abierto | a-BYER-to | Signs in town: Open |  |
+| `dc83b01423` | cerrado hoy | se-RRA-do oy | Signs in town: Closed today |  |
+| `0b38ae7555` | salida | sa-LI-da | Signs in town: Exit |  |
+| `1d7f53dfb1` | baño | BA-nyo | Signs in town: Toilet |  |
+| `fb430e74e5` | farmacia | far-MA-sya | Signs in town: Pharmacy |  |
+| `a604b86418` | ¡hola! perdón, llego tarde. | ¡O-la! per-DON, YE-go TAR-de. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `ea8963a5c6` | está lloviendo mucho. | es-TA yo-BYEN-do MU-cho. | A friend who's late: It's raining a lot. |  |
+| `8f64164d97` | estoy en el camión. | es-TOY en el ka-MYON. | A friend who's late: I'm on the bus. |  |
+| `653607a518` | llego al café en diez minutos. | YE-go al ka-FE en dyes mi-NU-tos. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `3515e495e6` | ¡tengo mucha hambre! ¡hasta luego! | ¡TEN-go MU-cha AM-bre! ¡AS-ta LWE-go! | A friend who's late: I'm very hungry! See you soon! |  |
+| `e6034f169e` | un día, Lupita fue al mercado. | un DI-a, lu-PI-ta fwe al mer-KA-do. | The lost wallet: One day Lupita went to the market. |  |
+| `90cc4bf69f` | de repente dijo: "¿dónde está mi cartera?" | de rre-PEN-te DI-ho: "¿DON-de es-TA mi kar-TE-ra?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `7aa03499da` | estaba muy preocupada. | es-TA-ba muy pre-o-ku-PA-da. | The lost wallet: She was very worried. |  |
+| `58eec6f4b1` | un señor dijo: "¿es su cartera?" | un se-NYOR DI-ho: "¿es su kar-TE-ra?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `da6a9fe21a` | "¡sí! ¡gracias!", dijo Lupita. | "¡si! ¡GRA-syas!", DI-ho lu-PI-ta. | The lost wallet: “Yes! Thank you!” said Lupita. |  |
+| `a534af8794` | al final estaba contenta. "¡gracias a Dios!" | al fi-NAL es-TA-ba kon-TEN-ta. "¡GRA-syas a dyos!" | The lost wallet: In the end she was happy. “Thank God!” |  |
