@@ -553,7 +553,7 @@ window.DIALOGUES = {
       { who: 'B', th: "¿y trabajarías?", rom: "¿i tra-ba-ha-RI-as?", en: "And would you work?" },
       { who: 'A', th: "sí, pero menos. me gustaría tener más tiempo.", rom: "si, PE-ro ME-nos. me gus-ta-RI-a te-NER mas TYEM-po.", en: "Yes, but less. I'd like to have more time." },
       { who: 'B', th: "pues no tenemos un millón, pero si hace sol el sábado, podríamos ir a la playa.", rom: "pwes no te-NE-mos un mi-YON, PE-ro si A-se sol el SA-ba-do, po-DRI-a-mos ir a la PLA-ya.", en: "Well, we don't have a million, but if it's sunny on Saturday, we could go to the beach." },
-      { who: 'A', th: "¡sale! eso sí se puede.", rom: "¡SA-le! E-so si se PWE-de.", en: "Deal! That we can do." },
+      { who: 'A', th: "¡sobres! eso sí se puede.", rom: "¡SO-bres! E-so si se PWE-de.", en: "Deal! That we can do." },
     ],
   },
   "renting": {

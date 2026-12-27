@@ -1115,7 +1115,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `356c92fe8b` | ¿y trabajarías? | ¿i tra-ba-ha-RI-as? | conversation: And would you work? |  |
 | `582296f89b` | sí, pero menos. me gustaría tener más tiempo. | si, PE-ro ME-nos. me gus-ta-RI-a te-NER mas TYEM-po. | conversation: Yes, but less. I'd like to have more time. |  |
 | `0d94dd9429` | pues no tenemos un millón, pero si hace sol el sábado, podríamos ir a la playa. | pwes no te-NE-mos un mi-YON, PE-ro si A-se sol el SA-ba-do, po-DRI-a-mos ir a la PLA-ya. | conversation: Well, we don't have a million, but if it's sunny on Saturday, we could go to the beach. |  |
-| `0f106c796d` | ¡sale! eso sí se puede. | ¡SA-le! E-so si se PWE-de. | conversation: Deal! That we can do. |  |
+| `1f313ba8d5` | ¡sobres! eso sí se puede. | ¡SO-bres! E-so si se PWE-de. | conversation: Deal! That we can do. |  |
 
 ## Unit 45 · Renting a place
 

@@ -808,6 +808,7 @@ Object.assign(window.LEXICON, {
   "prometo": { en: "I promise", match: ["promise"] },
   "secreto": { en: "a secret", match: ["secret"] },
   "avisas": { en: "you let know", match: ["know"] },
+  "sobres": { en: "deal!, okay! (Mexican slang; also: envelopes)", match: ["deal"] },
   "dices": { en: "you say, you tell", match: ["know"] },
   "Jesús": { en: "Jesus", match: ["jesus"] },
   "cambió": { en: "(he, she, it) changed", match: ["changed"] },

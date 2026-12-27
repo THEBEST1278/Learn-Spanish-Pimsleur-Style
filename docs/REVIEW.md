@@ -34,6 +34,3 @@ These are the phrases the author is least sure of:
 | Phrase id | Question |
 |---|---|
 | Pronunciation | The guide writes *ll* and *y* as *y*, and *z* and *ce/ci* as *s*. Good defaults? |
-| `so-you-know` | *para que sepas*: friendly, or a little rude? |
-| `deposit` | *¿cuánto piden de depósito?*: natural on the phone? |
-| `had-done` conversation | *una disculpa*, *ándale*, *¡sale!* and *yo invito* in the B1 conversations: used the right way? |

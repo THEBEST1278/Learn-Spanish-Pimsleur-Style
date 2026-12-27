@@ -3318,6 +3318,7 @@ window.AUDIO = {
  "sistema": "2bd603bdfc",
  "siéntese": "da53cbc4da",
  "siéntese, por favor. cuénteme de usted.": "12319c306c",
+ "sobres": "50f6138dd0",
  "sol": "fbb93bb966",
  "sol el sábado, podríamos ir a la playa.": "6e3ff8b0d5",
  "sol. vamos a la playa.": "e959e455a6",
@@ -4114,8 +4115,8 @@ window.AUDIO = {
  "¡qué padre! ¿dónde vivían?": "02e4949f4e",
  "¡qué padre! ¿y qué más?": "d860179380",
  "¡qué sorpresa! acabo de llegar a Guadalajara.": "b34e8bc1e7",
- "¡sale! eso sí se puede.": "0f106c796d",
  "¡salud!": "53819c32c2",
+ "¡sobres! eso sí se puede.": "1f313ba8d5",
  "¡soy yo, tu amiga!": "05606aa96a",
  "¡soy yo, tu amigo!": "d0a1ae1677",
  "¡te extraño!": "02bbec68eb",
@@ -4385,4 +4386,4 @@ window.AUDIO = {
  "última vez, habíamos quedado a las seis…": "60de7c288a"
 };
 // Every file the offline download fetches, both voices, in bytes.
-window.AUDIO_BYTES = 146340576;
+window.AUDIO_BYTES = 146367216;
